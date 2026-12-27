@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d3a33">
+  <title>My Journey | Parishram</title>
+  <link rel="icon" href="./assets/logo-DAm-KEj_.jpg">
+  <script src="./js/v2-flags.js?v=8.1.0-c9db0c14"></script>
+  <script type="module" crossorigin src="./assets/main-BbyLyBAX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-CepI3pBd.css">
+  <link rel="stylesheet" crossorigin href="./assets/tailwind-GmW2zSVX.css">
+  <link rel="stylesheet" crossorigin href="./assets/engine-QtUhEgO0.css">
+</head>
+<body class="min-h-screen antialiased" data-page="journey">
+
+  <!-- The top bar, phone menu, bottom bar and sidebar of every page. Filled from NAV_CONFIG in js/router.js. -->
+  <!-- Top Bar (Sukapha Studies — Two-Tier Contextual Desktop + Compact Mobile) -->
+  <header id="siteHeader" class="site-header text-white sticky top-0 z-30 no-print">
+    <!-- Tier 1: Primary Bar -->
+    <div class="sk-tier1">
+      <div class="max-w-[1600px] mx-auto px-4 sm:px-6 h-[56px] lg:h-[60px] flex items-center justify-between gap-3">
+        <!-- Left: Brand + Primary Nav -->
+        <div class="flex items-center gap-4 min-w-0">
+          <button type="button" onclick="switchView(NAV_CONFIG.brand.homeView)" class="sk-brand-btn" aria-label="Sukapha Studies Home">
+            <span class="sk-brand-accent" aria-hidden="true"></span>
+            <span>
+              <span class="sk-brand-title block">Sukapha Studies</span>
+              <span class="sk-brand-sub block lg:hidden">APSC &amp; UPSC</span>
+            </span>
+          </button>
+
+          <span class="sk-brand-divider" aria-hidden="true"></span>
+          <span class="sk-brand-tag">APSC &amp; UPSC &middot; Prelims and Mains</span>
+
+        </div>
+
+        <!-- Centre: primary navigation -->
+          <nav class="sk-primary-nav" id="mainNav" aria-label="Primary navigation">
+            <!-- Populated dynamically from shared NAV_CONFIG -->
+          </nav>
+
+        <!-- Right: Desktop Utilities (Notepad + Tools dropdown) / Mobile (Notes + Hamburger) -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" onclick="switchView('study-material')" class="sk-util-btn sk-desktop-only"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.7v13.8c3.500-.2 6.500.3 8.500 1.800 2-1.500 5-2 8.500-1.800V4.700C17 4.500 14 5 12 6.500zM12 6.500v13.800"/></svg><span>Learning</span></button>
+          <a href="diagnostic.html" data-util-view="diagnostics" class="sk-util-btn sk-util-primary sk-desktop-only"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v5h5M8.5 12.5h7M8.5 16.5h5"/></svg><span>Diagnostics Test</span></a>
+          <button type="button" id="btnToggleNotepad" class="sk-util-btn sk-util-plain" title="Open your notepad" aria-label="Notepad">
+            <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4.500" width="14" height="16.500" rx="2"/><path d="M9 3v3M12 3v3M15 3v3M8.500 10.500h7M8.500 14h7M8.500 17.500h4"/></svg>
+            <span class="hidden lg:inline">Notepad</span>
+            <span class="lg:hidden">Notes</span>
+          </button>
+
+          <div class="sk-tools-wrap hidden lg:block" id="toolsDropdownWrap">
+            <button type="button" id="btnToolsDropdown" class="sk-util-btn sk-util-plain" aria-haspopup="true" aria-expanded="false" aria-controls="toolsDropdownMenu">
+              <span>Tools</span>
+              <svg class="sk-chevron w-3.5 h-3.5 opacity-80" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="5 8 10 13 15 8"></polyline>
+              </svg>
+            </button>
+            <div id="toolsDropdownMenu" class="sk-tools-menu" role="menu" aria-label="Tools menu">
+              <!-- Populated dynamically from shared NAV_CONFIG -->
+            </div>
+          </div>
+
+          <!-- Parishram Assistant: src/assistant/main.ts -->
+          <button type="button" id="paTrigger" class="sk-util-btn pa-trigger" aria-label="Assistant" title="Parishram Assistant" aria-expanded="false" aria-controls="paPanel">
+            <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z M8 9.5h8 M8 12.5h5"/></svg>
+            <span>Assistant</span>
+          </button>
+
+          <button type="button" id="btnMobileMenuToggle" class="sk-hamburger-btn lg:hidden" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+
+          <span id="mobileOverallBadge" class="hidden">0%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tier 2: Contextual Secondary Navigation (Desktop only, auto-shown for Practice/Mains/Review) -->
+    <div id="secondaryNavBar" class="sk-tier2" aria-label="Section modules">
+      <div class="max-w-[1600px] mx-auto px-4 sm:px-6 sk-tier2-inner" id="secondaryNav">
+        <!-- Populated dynamically from shared NAV_CONFIG -->
+      </div>
+    </div>
+
+    <!-- Hidden legacy utility triggers to preserve existing event listeners with zero duplication -->
+    <div class="hidden" aria-hidden="true">
+      <button type="button" id="btnExportJson"></button>
+      <input id="inputImportJson" type="file" accept="application/json" />
+      <button type="button" id="btnExportCsv"></button>
+      <button type="button" id="btnPrint"></button>
+    </div>
+  </header>
+
+  <!-- Mobile Collapsible Navigation Drawer -->
+  <div id="mobileNavBackdrop" class="sk-mobile-backdrop no-print" onclick="closeMobileMenu()" aria-hidden="true"></div>
+  <aside id="mobileNavDrawer" class="sk-mobile-drawer no-print" aria-label="Navigation menu" aria-hidden="true" inert>
+    <div class="sk-drawer-head">
+      <div class="flex items-center gap-2.5">
+        <span class="sk-brand-accent" style="height:24px;" aria-hidden="true"></span>
+        <div>
+          <div class="text-[15px] font-bold leading-tight">Navigation</div>
+          <div class="text-[10.5px] text-[#a9bdb9] leading-tight">Sukapha Studies</div>
+        </div>
+      </div>
+      <button type="button" id="btnCloseMobileMenu" class="w-8 h-8 rounded-lg inline-flex items-center justify-center text-[#dce7e5] hover:bg-white/10 hover:text-white cursor-pointer" aria-label="Close navigation menu">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileNavDrawerBody" class="sk-drawer-body">
+      <!-- Populated dynamically from shared NAV_CONFIG -->
+    </div>
+  </aside>
+
+  <!-- Mobile Fixed Bottom Navigation Bar (4 primary tabs) -->
+  <nav id="mobileBottomNav" class="sk-bottom-nav no-print" aria-label="Mobile navigation">
+    <!-- Populated dynamically from shared NAV_CONFIG -->
+  </nav>
+
+  <div class="app-shell-wrap">
+  <aside class="sk-quick no-print" aria-label="Quick access">
+    <div class="sk-quick-title">Quick access</div>
+    <nav id="quickNavList" aria-label="Quick access"><!-- Filled from NAV_CONFIG.quick --></nav>
+  </aside>
+  <div class="app-main-col">
+
+  <main id="main" class="wrap wide" tabindex="-1">
+    <h1 id="title" tabindex="-1">My Journey</h1>
+    <div id="out"><p class="mute" role="status">Reading your record…</p></div>
+  </main>
+    </div><!-- /.app-main-col -->
+
+  <!-- Global Collapsible Right-Hand Notepad Drawer (closed by default) -->
+  <div id="notepadBackdrop" class="notepad-backdrop no-print" onclick="closeNotepadDrawer()"></div>
+  <aside id="globalNotepadDrawer" class="notepad-drawer no-print" aria-label="Global Notepad">
+    <div class="flex items-center justify-between px-4 py-3 border-b border-[#e3eae8]">
+      <h2 class="text-[16px] font-bold text-[#1d2f30]">Notepad</h2>
+      <button type="button" id="btnCloseNotepad" class="w-7 h-7 rounded-md inline-flex items-center justify-center text-[#607371] hover:bg-[#f0f4f3] hover:text-[#1d2f30] cursor-pointer text-lg leading-none" title="Close Notepad">&times;</button>
+    </div>
+
+    <div class="px-4 pt-3 pb-2">
+      <div class="seg-group w-full flex">
+        <button type="button" id="btnNpModeQuick" class="seg-btn flex-1 is-active" data-np-mode="quick">Quick notes</button>
+        <button type="button" id="btnNpModeQuestion" class="seg-btn flex-1" data-np-mode="question">Question notes</button>
+      </div>
+    </div>
+
+    <div id="npLinkedQuestionBar" class="hidden px-4 pb-2">
+      <div class="text-[11px] font-medium text-[#607371]">Linked question</div>
+      <div id="npLinkedQuestionLabel" class="text-[12.5px] font-bold text-[#1d2f30] mt-0.5 truncate">—</div>
+      <div id="npLinkedQuestionHint" class="hidden text-[11.5px] text-[#7a8f8c] mt-1">Open or click "Question note" on any MCQ to attach a note to it.</div>
+    </div>
+
+    <div class="flex-1 flex flex-col px-4 pb-4 min-h-0">
+      <textarea id="npEditorTextarea" class="np-textarea" placeholder="Write quick notes, formulas, mnemonics, or revision reminders..."></textarea>
+      <div class="flex items-center justify-between mt-2.5 text-[11px] text-[#607371]">
+        <span id="npSaveStatus">Saved automatically</span>
+        <span id="npCharCount">0 chars</span>
+      </div>
+      <div class="grid grid-cols-2 gap-2 mt-3">
+        <button type="button" id="btnNpClear" class="btn-outline-sage py-2 px-3 text-[12px]">Clear note</button>
+        <button type="button" id="btnNpCopy" class="btn-outline-sage py-2 px-3 text-[12px]">Copy note</button>
+      </div>
+    </div>
+  </aside>
+  </div><!-- /.app-shell-wrap -->
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 bg-slate-900 text-white text-xs font-medium px-4 py-2.5 rounded-lg shadow-lg border border-slate-700"></div>
+
+
+
+<script src="./js/subject-registry.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/store.js?v=8.1.0-c9db0c14"></script>
+<script src="./data-loader.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/router.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/router-functions.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/v2-nav.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/v2-focus.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/shell.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/flashcard-ui.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/v2-ui.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/v2-rules.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/v2-data.js?v=8.1.0-c9db0c14"></script>
+<script src="./js/v2-journey.js?v=8.1.0-c9db0c14"></script>
+</body>
+</html>

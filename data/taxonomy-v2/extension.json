@@ -1,0 +1,5035 @@
+{
+ "title": "Parishram competency extension 7.11",
+ "release": "7.11",
+ "date": "2026-12-27",
+ "status": "PROPOSED: machine-written, not reviewed by the academic team",
+ "note": "Competencies for topics the September 2026 subject taxonomies do not cover: Assam and the North-East, current affairs, art and culture, world geography, public bodies, emerging technology and others. Topic IDs are the recall-module IDs. The owner’s own taxonomy files are unchanged.",
+ "topics": [
+  {
+   "topic_id": "CA-M001",
+   "name": "Sports & Championships",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X001-A",
+    "CA-X001-B",
+    "CA-X001-C",
+    "CA-X001-D",
+    "CA-X001"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "CA-M002",
+   "name": "General Knowledge & Static Misc",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X002-A",
+    "CA-X002-B",
+    "CA-X002-C",
+    "CA-X002-D",
+    "CA-X002"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "CA-M003",
+   "name": "International Organisations & Indices",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X003-A",
+    "CA-X003-B",
+    "CA-X003-C",
+    "CA-X003-D",
+    "CA-X003-E",
+    "CA-X003-F",
+    "CA-X003"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "CA-M004",
+   "name": "Awards, Honours & Personalities",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X004-A",
+    "CA-X004-B",
+    "CA-X004-C",
+    "CA-X004-D",
+    "CA-X004"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "CA-M005",
+   "name": "International Relations & Summits",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X005-A",
+    "CA-X005-B",
+    "CA-X005-C",
+    "CA-X005-D",
+    "CA-X005"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "CA-M006",
+   "name": "Government Schemes & Policies",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X006-A",
+    "CA-X006-B",
+    "CA-X006-C",
+    "CA-X006-D",
+    "CA-X006"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "CA-M007",
+   "name": "Defence & Military Exercises",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X007-A",
+    "CA-X007-B",
+    "CA-X007-C",
+    "CA-X007-D",
+    "CA-X007-E",
+    "CA-X007"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "CA-M008",
+   "name": "National News, Days & Books",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X008-A",
+    "CA-X008"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "CA-M009",
+   "name": "Indian Agriculture & Allied News",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X009-A",
+    "CA-X009-B",
+    "CA-X009-C",
+    "CA-X009"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "CA-M010",
+   "name": "Assam Current Affairs & NE",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "CA-X010"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M010",
+   "name": "Sangam Age — Cheras, Cholas, Pandyas, Polity, Trade & Literature",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X010-A",
+    "HIS-X010"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M021",
+   "name": "Rise of the Marathas, Shivaji, Ashtapradhan, Peshwas & Regional States",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X021-A",
+    "HIS-X021-B",
+    "HIS-X021"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M037",
+   "name": "Indian Temple Architecture (Nagara, Dravida, Vesara), Stupas, Caves & Rock-Cut Art",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X037-A",
+    "HIS-X037"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M038",
+   "name": "Indo-Islamic & Mughal Architecture, Sculpture Schools & Indian Paintings",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X038-A",
+    "HIS-X038"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M039",
+   "name": "Indian Literature, Scripts, Classical Languages & Epigraphy",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X039-A",
+    "HIS-X039"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M040",
+   "name": "Hindustani & Carnatic Music, Classical & Folk Dances, Theatre & Puppetry",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X040-A",
+    "HIS-X040-B",
+    "HIS-X040"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M041",
+   "name": "Six Orthodox Schools of Indian Philosophy (Shad-Darshana) & Hindu Law",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X041"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M042",
+   "name": "UNESCO World Heritage Sites, Intangible Cultural Heritage & Cultural Institutions",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X042-A",
+    "HIS-X042"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M043",
+   "name": "Pragjyotisha, Kamarupa — Varman, Mlechchha (Salastambha) & Pala Dynasties",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X043-A",
+    "HIS-X043-B",
+    "HIS-X043-C",
+    "HIS-X043"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M044",
+   "name": "Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat)",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X044-A",
+    "HIS-X044-B",
+    "HIS-X044-C",
+    "HIS-X044-D",
+    "HIS-X044-E",
+    "HIS-X044"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M045",
+   "name": "Chutia, Kachari (Dimasa), Koch & Contemporary Northeast Kingdoms",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X045-A",
+    "HIS-X045-B",
+    "HIS-X045"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M046",
+   "name": "Neo-Vaishnavite Movement (Sankardeva, Madhavdeva), Sattras & Assamese Literature",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X046-A",
+    "HIS-X046-B",
+    "HIS-X046"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M047",
+   "name": "Moamoria Rebellion, Burmese Invasions, Treaty of Yandabo (1826) & British Administration",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X047-A",
+    "HIS-X047"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M048",
+   "name": "Assam in 1857, Peasant Uprisings (Phulaguri, Patharughat) & Freedom Movement",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X048-A",
+    "HIS-X048-B",
+    "HIS-X048-C",
+    "HIS-X048"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M049",
+   "name": "Important Personalities, Monuments (Moidams, Rang Ghar, Talatal Ghar) & Buranjis",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X049-A",
+    "HIS-X049"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "HIS-M050",
+   "name": "Assam & Northeast Festivals, Dances (Sattriya, Bihu), Textiles & Tribes",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "HIS-X050-A",
+    "HIS-X050-B",
+    "HIS-X050-C",
+    "HIS-X050-D",
+    "HIS-X050"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M013",
+   "name": "Coral Reefs, Marine Resources & Sea-Level Dynamics",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X013-A",
+    "GEO-X013-B",
+    "GEO-X013"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M014",
+   "name": "Latitudes, Longitudes, Time Zones, Earth Motions & Borders",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X014-A",
+    "GEO-X014-B",
+    "GEO-X014"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M015",
+   "name": "World Mountains, Plateaus, Plains, Deserts & Grasslands",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X015-A",
+    "GEO-X015-B",
+    "GEO-X015-C",
+    "GEO-X015"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M016",
+   "name": "World Rivers, Lakes, Seas, Straits, Canals & Islands",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X016-A",
+    "GEO-X016-B",
+    "GEO-X016-C",
+    "GEO-X016"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M017",
+   "name": "Countries, Capitals, Geopolitical Boundaries & Continents",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X017-A",
+    "GEO-X017-B",
+    "GEO-X017-C",
+    "GEO-X017-D",
+    "GEO-X017"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M026",
+   "name": "Indian Cropping Seasons, Major Crops & Agro-Climatic Regions",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X026-A",
+    "GEO-X026-B",
+    "GEO-X026"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M027",
+   "name": "Irrigation Systems, Canals, Micro-Irrigation & Land Degradation",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X027-A",
+    "GEO-X027"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M028",
+   "name": "Metallic, Non-Metallic & Critical Minerals of India & World",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X028-A",
+    "GEO-X028-B",
+    "GEO-X028"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M029",
+   "name": "Energy Resources: Coal, Petroleum, Natural Gas, Nuclear & Renewables",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X029-A",
+    "GEO-X029-B",
+    "GEO-X029"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M030",
+   "name": "Industrial Regions, Manufacturing & Transport Networks",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X030-A",
+    "GEO-X030"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M031",
+   "name": "Population Distribution, Growth, Census 2011 Trends & Migration",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X031-A",
+    "GEO-X031"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M032",
+   "name": "Human Settlements, Urbanisation & World/Indian Tribes",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X032-A",
+    "GEO-X032"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M033",
+   "name": "Physiography, Geology & Seismic Hazards of Assam & Northeast",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X033-A",
+    "GEO-X033-B",
+    "GEO-X033"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M034",
+   "name": "Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X034-A",
+    "GEO-X034-B",
+    "GEO-X034"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M035",
+   "name": "Climate, Soils, Forests & Biodiversity of Assam & Northeast",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X035-A",
+    "GEO-X035-B",
+    "GEO-X035-C",
+    "GEO-X035"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M036",
+   "name": "Agriculture, Tea, Handloom & Plantation Economy of Assam",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X036"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M037",
+   "name": "Minerals, Oil, Coal, Energy & Industries of Assam & Northeast",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X037"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M038",
+   "name": "Population, Tribes, Districts, Boundaries & Human Geography of Assam",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X038-A",
+    "GEO-X038-B",
+    "GEO-X038-C",
+    "GEO-X038"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M002",
+   "name": "Economic Systems: Capitalist, Socialist & Mixed Economy",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X002"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M019",
+   "name": "Cryptocurrency, Blockchain, NFTs & CBDC (Digital Rupee)",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X019-A",
+    "ECO-X019"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M031",
+   "name": "Business Cycles & Economic Recovery Shapes",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X031"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M032",
+   "name": "Money Market Instruments (T-Bills, CP, CD, Call Money)",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X032"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M033",
+   "name": "Capital Market, Equities, Bonds, G-Secs & Sovereign Gold Bonds",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X033-A",
+    "ECO-X033"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M034",
+   "name": "SEBI, Mutual Funds, Derivatives & FSDC",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X034"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M035",
+   "name": "Insurance Sector, IRDAI & Pension Reforms (PFRDA, NPS, EPFO)",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X035"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M049",
+   "name": "IMF, World Bank Group & Bretton Woods Institutions",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X049"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M051",
+   "name": "Multilateral Banks (ADB, NDB, AIIB), G20 & Regional FTAs",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X051"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M056",
+   "name": "Demographics, Census Indicators & Age-Sex Pyramid",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X056"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M065",
+   "name": "Infrastructure, Energy, Telecom & Investment Models (PPP, BOT, HAM)",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X065"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M067",
+   "name": "Flagship Union Welfare Schemes: Health, Housing, Sanitation & Education",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X067-A",
+    "ECO-X067-B",
+    "ECO-X067"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M068",
+   "name": "Assam Macro Economy, GSDP, Sectoral Structure & Demographics",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X068-A",
+    "ECO-X068"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M069",
+   "name": "Assam Agriculture, Tea, Bamboo, Sericulture & Allied Sectors",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X069-A",
+    "ECO-X069"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M070",
+   "name": "Assam Petroleum, Gas Cracker, Power, Waterways & Connectivity",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X070"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M071",
+   "name": "Assam State Finances, Budget, Taxation & Planning",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X071"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ECO-M072",
+   "name": "Assam Flagship Welfare, Livelihood & Entrepreneurship Schemes",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ECO-X072"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ENV-M012",
+   "name": "National Parks, Wildlife Sanctuaries & Conservation/Community Reserves",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ENV-X012"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "ENV-M027",
+   "name": "Assam's National Parks, Wildlife Sanctuaries, Tiger & Elephant Reserves",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "ENV-X027-A",
+    "ENV-X027"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "GEO-M022",
+   "name": "Mechanism of the Indian Monsoon, ENSO & IOD",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "GEO-X022"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M005",
+   "name": "Crown Rule Acts (1861–1947)",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X005"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M010",
+   "name": "National Symbols, Flag Code & Protocol",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X010-A",
+    "POL-X010"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M058",
+   "name": "CAG, UPSC, SPSC & Joint PSC",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X058-A",
+    "POL-X058"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M059",
+   "name": "NCST, NCSC, NCBC & Special Officer for Linguistic Minorities",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X059"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M060",
+   "name": "NHRC, SHRC, CVC, CBI, Lokpal & CIC/RTI",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X060-A",
+    "POL-X060-B",
+    "POL-X060-C",
+    "POL-X060"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M061",
+   "name": "NITI Aayog, Law Commission & Other Regulatory Bodies",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X061-A",
+    "POL-X061"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M062",
+   "name": "Criminal Laws, Preventive Detention & Internal Security Governance",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X062-A",
+    "POL-X062"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M063",
+   "name": "Public Policy, E-Governance & Welfare Schemes",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X063-A",
+    "POL-X063"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M065",
+   "name": "Assam Executive, Legislature & Chief Ministers",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X065"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M066",
+   "name": "Assam Sixth Schedule, Autonomous Councils & ILP",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X066"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "POL-M067",
+   "name": "Assam Local Governance, Portals & State Laws",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "POL-X067"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "SCI-M011",
+   "name": "Atomic Structure, Radioactivity, Fission, Fusion & Nuclear Reactors",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "SCI-X011-A",
+    "SCI-X011-B",
+    "SCI-X011"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "SCI-M021",
+   "name": "Genetics, DNA/RNA, Mendelian Inheritance & Evolution",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "SCI-X021-A",
+    "SCI-X021"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "SCI-M028",
+   "name": "Recombinant DNA, CRISPR, GM Crops, Cloning & Stem Cells",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "SCI-X028-A",
+    "SCI-X028"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "SCI-M029",
+   "name": "Vaccines, Bioremediation, Bioinformatics & Indian Biotech Missions",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "SCI-X029"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "SCI-M031",
+   "name": "Computers, Hardware, Software, Networking, Cybersecurity & Semiconductors",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "SCI-X031-A",
+    "SCI-X031-B",
+    "SCI-X031"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "SCI-M032",
+   "name": "AI, Quantum Computing, 5G/6G, Blockchain, Robotics & Defence Tech (DRDO)",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "SCI-X032-A",
+    "SCI-X032-B",
+    "SCI-X032-C",
+    "SCI-X032-D",
+    "SCI-X032"
+   ],
+   "microtopics": []
+  },
+  {
+   "topic_id": "APT-M013",
+   "name": "Emotional intelligence, behaviour and personality",
+   "status": "proposed",
+   "tier2_competency_ids": [
+    "APT-X013-A",
+    "APT-X013-B",
+    "APT-X013"
+   ],
+   "microtopics": []
+  }
+ ],
+ "tier2_competencies": [
+  {
+   "competency_id": "CA-X001-A",
+   "tier": 2,
+   "name": "Follow cricket: formats, tournaments, records and players",
+   "learning_outcome": "Given an unseen multiple-choice question on Sports & Championships, the learner can follow cricket: formats, tournaments, records and players, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M001"
+   ],
+   "microtopic_ids": [
+    "CA-M001"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X001-B",
+   "tier": 2,
+   "name": "Place the Olympic, Asian, Commonwealth and National Games: hosts, mottos, medals",
+   "learning_outcome": "Given an unseen multiple-choice question on Sports & Championships, the learner can place the Olympic, Asian, Commonwealth and National Games: hosts, mottos, medals, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M001"
+   ],
+   "microtopic_ids": [
+    "CA-M001"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X001-C",
+   "tier": 2,
+   "name": "Match football, hockey and other team-sport tournaments with winners and hosts",
+   "learning_outcome": "Given an unseen multiple-choice question on Sports & Championships, the learner can match football, hockey and other team-sport tournaments with winners and hosts, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M001"
+   ],
+   "microtopic_ids": [
+    "CA-M001"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X001-D",
+   "tier": 2,
+   "name": "Match tennis, badminton, chess and other individual titles with players",
+   "learning_outcome": "Given an unseen multiple-choice question on Sports & Championships, the learner can match tennis, badminton, chess and other individual titles with players, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M001"
+   ],
+   "microtopic_ids": [
+    "CA-M001"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X001",
+   "tier": 2,
+   "name": "Identify sports, their terms, trophies and personalities",
+   "learning_outcome": "Given an unseen multiple-choice question on Sports & Championships, the learner can identify sports, their terms, trophies and personalities, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M001"
+   ],
+   "microtopic_ids": [
+    "CA-M001"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X002-A",
+   "tier": 2,
+   "name": "Expand abbreviations and identify symbols, inventions and firsts",
+   "learning_outcome": "Given an unseen multiple-choice question on General Knowledge & Static Misc, the learner can expand abbreviations and identify symbols, inventions and firsts, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M002"
+   ],
+   "microtopic_ids": [
+    "CA-M002"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X002-B",
+   "tier": 2,
+   "name": "Explain journalism, public relations and media ethics",
+   "learning_outcome": "Given an unseen multiple-choice question on General Knowledge & Static Misc, the learner can explain journalism, public relations and media ethics, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M002"
+   ],
+   "microtopic_ids": [
+    "CA-M002"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X002-C",
+   "tier": 2,
+   "name": "Place world history, thinkers and works of art",
+   "learning_outcome": "Given an unseen multiple-choice question on General Knowledge & Static Misc, the learner can place world history, thinkers and works of art, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M002"
+   ],
+   "microtopic_ids": [
+    "CA-M002"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X002-D",
+   "tier": 2,
+   "name": "Identify companies, brands and business leaders",
+   "learning_outcome": "Given an unseen multiple-choice question on General Knowledge & Static Misc, the learner can identify companies, brands and business leaders, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M002"
+   ],
+   "microtopic_ids": [
+    "CA-M002"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X002",
+   "tier": 2,
+   "name": "Answer mixed general-knowledge items by elimination",
+   "learning_outcome": "Given an unseen multiple-choice question on General Knowledge & Static Misc, the learner can answer mixed general-knowledge items by elimination, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M002"
+   ],
+   "microtopic_ids": [
+    "CA-M002"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X003-A",
+   "tier": 2,
+   "name": "Identify the mandate and work of the United Nations and its agencies",
+   "learning_outcome": "Given an unseen multiple-choice question on International Organisations & Indices, the learner can identify the mandate and work of the United Nations and its agencies, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M003"
+   ],
+   "microtopic_ids": [
+    "CA-M003"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X003-B",
+   "tier": 2,
+   "name": "Distinguish global economic bodies: IMF, World Bank, WTO, G20, OECD",
+   "learning_outcome": "Given an unseen multiple-choice question on International Organisations & Indices, the learner can distinguish global economic bodies: IMF, World Bank, WTO, G20, OECD, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M003"
+   ],
+   "microtopic_ids": [
+    "CA-M003"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X003-C",
+   "tier": 2,
+   "name": "Match regional groupings with members, seats and aims",
+   "learning_outcome": "Given an unseen multiple-choice question on International Organisations & Indices, the learner can match regional groupings with members, seats and aims, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M003"
+   ],
+   "microtopic_ids": [
+    "CA-M003"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X003-D",
+   "tier": 2,
+   "name": "Interpret global indices, reports and rankings and who publishes them",
+   "learning_outcome": "Given an unseen multiple-choice question on International Organisations & Indices, the learner can interpret global indices, reports and rankings and who publishes them, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M003"
+   ],
+   "microtopic_ids": [
+    "CA-M003"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X003-E",
+   "tier": 2,
+   "name": "Relate treaties, conventions and protocols to their purpose",
+   "learning_outcome": "Given an unseen multiple-choice question on International Organisations & Indices, the learner can relate treaties, conventions and protocols to their purpose, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M003"
+   ],
+   "microtopic_ids": [
+    "CA-M003"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X003-F",
+   "tier": 2,
+   "name": "Identify leaders, thinkers and office-holders from a description",
+   "learning_outcome": "Given an unseen multiple-choice question on International Organisations & Indices, the learner can identify leaders, thinkers and office-holders from a description, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M003"
+   ],
+   "microtopic_ids": [
+    "CA-M003"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X003",
+   "tier": 2,
+   "name": "Identify international organisations by mandate, membership and headquarters",
+   "learning_outcome": "Given an unseen multiple-choice question on International Organisations & Indices, the learner can identify international organisations by mandate, membership and headquarters, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M003"
+   ],
+   "microtopic_ids": [
+    "CA-M003"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X004-A",
+   "tier": 2,
+   "name": "Match Nobel and other science or peace prizes with laureates and work",
+   "learning_outcome": "Given an unseen multiple-choice question on Awards, Honours & Personalities, the learner can match Nobel and other science or peace prizes with laureates and work, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M004"
+   ],
+   "microtopic_ids": [
+    "CA-M004"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X004-B",
+   "tier": 2,
+   "name": "Match film, music and performing-arts awards with recipients",
+   "learning_outcome": "Given an unseen multiple-choice question on Awards, Honours & Personalities, the learner can match film, music and performing-arts awards with recipients, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M004"
+   ],
+   "microtopic_ids": [
+    "CA-M004"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X004-C",
+   "tier": 2,
+   "name": "Match books and literary awards with authors",
+   "learning_outcome": "Given an unseen multiple-choice question on Awards, Honours & Personalities, the learner can match books and literary awards with authors, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M004"
+   ],
+   "microtopic_ids": [
+    "CA-M004"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X004-D",
+   "tier": 2,
+   "name": "Distinguish civilian, gallantry and institutional honours",
+   "learning_outcome": "Given an unseen multiple-choice question on Awards, Honours & Personalities, the learner can distinguish civilian, gallantry and institutional honours, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M004"
+   ],
+   "microtopic_ids": [
+    "CA-M004"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X004",
+   "tier": 2,
+   "name": "Identify personalities in the news from their work",
+   "learning_outcome": "Given an unseen multiple-choice question on Awards, Honours & Personalities, the learner can identify personalities in the news from their work, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M004"
+   ],
+   "microtopic_ids": [
+    "CA-M004"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X005-A",
+   "tier": 2,
+   "name": "Explain India’s relations with its neighbours",
+   "learning_outcome": "Given an unseen multiple-choice question on International Relations & Summits, the learner can explain India’s relations with its neighbours, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M005"
+   ],
+   "microtopic_ids": [
+    "CA-M005"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X005-B",
+   "tier": 2,
+   "name": "Explain India’s bilateral agreements and strategic partnerships",
+   "learning_outcome": "Given an unseen multiple-choice question on International Relations & Summits, the learner can explain India’s bilateral agreements and strategic partnerships, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M005"
+   ],
+   "microtopic_ids": [
+    "CA-M005"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X005-C",
+   "tier": 2,
+   "name": "Place conflicts, elections and political change abroad",
+   "learning_outcome": "Given an unseen multiple-choice question on International Relations & Summits, the learner can place conflicts, elections and political change abroad, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M005"
+   ],
+   "microtopic_ids": [
+    "CA-M005"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X005-D",
+   "tier": 2,
+   "name": "Identify summits, blocs and their outcomes",
+   "learning_outcome": "Given an unseen multiple-choice question on International Relations & Summits, the learner can identify summits, blocs and their outcomes, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M005"
+   ],
+   "microtopic_ids": [
+    "CA-M005"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X005",
+   "tier": 2,
+   "name": "Locate international events and the places linked with them",
+   "learning_outcome": "Given an unseen multiple-choice question on International Relations & Summits, the learner can locate international events and the places linked with them, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M005"
+   ],
+   "microtopic_ids": [
+    "CA-M005"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X006-A",
+   "tier": 2,
+   "name": "Match health, women, child and social-security schemes with aims and beneficiaries",
+   "learning_outcome": "Given an unseen multiple-choice question on Government Schemes & Policies, the learner can match health, women, child and social-security schemes with aims and beneficiaries, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M006"
+   ],
+   "microtopic_ids": [
+    "CA-M006"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X006-B",
+   "tier": 2,
+   "name": "Match education, skill and employment schemes with aims and ministries",
+   "learning_outcome": "Given an unseen multiple-choice question on Government Schemes & Policies, the learner can match education, skill and employment schemes with aims and ministries, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M006"
+   ],
+   "microtopic_ids": [
+    "CA-M006"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X006-C",
+   "tier": 2,
+   "name": "Match farm, rural and food schemes with their design",
+   "learning_outcome": "Given an unseen multiple-choice question on Government Schemes & Policies, the learner can match farm, rural and food schemes with their design, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M006"
+   ],
+   "microtopic_ids": [
+    "CA-M006"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X006-D",
+   "tier": 2,
+   "name": "Match infrastructure, digital, energy and industry programmes with aims",
+   "learning_outcome": "Given an unseen multiple-choice question on Government Schemes & Policies, the learner can match infrastructure, digital, energy and industry programmes with aims, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M006"
+   ],
+   "microtopic_ids": [
+    "CA-M006"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X006",
+   "tier": 2,
+   "name": "Identify government schemes from their objectives",
+   "learning_outcome": "Given an unseen multiple-choice question on Government Schemes & Policies, the learner can identify government schemes from their objectives, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M006"
+   ],
+   "microtopic_ids": [
+    "CA-M006"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X007-A",
+   "tier": 2,
+   "name": "Match joint military exercises with countries, services and places",
+   "learning_outcome": "Given an unseen multiple-choice question on Defence & Military Exercises, the learner can match joint military exercises with countries, services and places, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M007"
+   ],
+   "microtopic_ids": [
+    "CA-M007"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X007-B",
+   "tier": 2,
+   "name": "Classify India’s missiles and air-defence systems",
+   "learning_outcome": "Given an unseen multiple-choice question on Defence & Military Exercises, the learner can classify India’s missiles and air-defence systems, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M007"
+   ],
+   "microtopic_ids": [
+    "CA-M007"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X007-C",
+   "tier": 2,
+   "name": "Identify naval ships, submarines and Coast Guard assets",
+   "learning_outcome": "Given an unseen multiple-choice question on Defence & Military Exercises, the learner can identify naval ships, submarines and Coast Guard assets, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M007"
+   ],
+   "microtopic_ids": [
+    "CA-M007"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X007-D",
+   "tier": 2,
+   "name": "Identify military aircraft, helicopters and armour",
+   "learning_outcome": "Given an unseen multiple-choice question on Defence & Military Exercises, the learner can identify military aircraft, helicopters and armour, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M007"
+   ],
+   "microtopic_ids": [
+    "CA-M007"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X007-E",
+   "tier": 2,
+   "name": "Place wars, military operations and peacekeeping",
+   "learning_outcome": "Given an unseen multiple-choice question on Defence & Military Exercises, the learner can place wars, military operations and peacekeeping, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M007"
+   ],
+   "microtopic_ids": [
+    "CA-M007"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X007",
+   "tier": 2,
+   "name": "Explain the organisation of India’s armed and security forces",
+   "learning_outcome": "Given an unseen multiple-choice question on Defence & Military Exercises, the learner can explain the organisation of India’s armed and security forces, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M007"
+   ],
+   "microtopic_ids": [
+    "CA-M007"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X008-A",
+   "tier": 2,
+   "name": "Match observance days, weeks and years with dates and themes",
+   "learning_outcome": "Given an unseen multiple-choice question on National News, Days & Books, the learner can match observance days, weeks and years with dates and themes, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M008"
+   ],
+   "microtopic_ids": [
+    "CA-M008"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X008",
+   "tier": 2,
+   "name": "Identify national events, launches, commissions and institutions",
+   "learning_outcome": "Given an unseen multiple-choice question on National News, Days & Books, the learner can identify national events, launches, commissions and institutions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M008"
+   ],
+   "microtopic_ids": [
+    "CA-M008"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X009-A",
+   "tier": 2,
+   "name": "Match crops with regions, seasons and leading producers",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Agriculture & Allied News, the learner can match crops with regions, seasons and leading producers, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M009"
+   ],
+   "microtopic_ids": [
+    "CA-M009"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X009-B",
+   "tier": 2,
+   "name": "Compare farming practices, irrigation and soil care",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Agriculture & Allied News, the learner can compare farming practices, irrigation and soil care, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M009"
+   ],
+   "microtopic_ids": [
+    "CA-M009"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X009-C",
+   "tier": 2,
+   "name": "Explain farm prices, credit, markets and agricultural programmes",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Agriculture & Allied News, the learner can explain farm prices, credit, markets and agricultural programmes, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M009"
+   ],
+   "microtopic_ids": [
+    "CA-M009"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X009",
+   "tier": 2,
+   "name": "Explain livestock, fisheries and allied activities",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Agriculture & Allied News, the learner can explain livestock, fisheries and allied activities, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M009"
+   ],
+   "microtopic_ids": [
+    "CA-M009"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "CA-X010",
+   "tier": 2,
+   "name": "Follow current developments in Assam and the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Current Affairs & NE, the learner can follow current developments in Assam and the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "CA-M010"
+   ],
+   "microtopic_ids": [
+    "CA-M010"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X010-A",
+   "tier": 2,
+   "name": "Interpret Sangam texts as historical sources",
+   "learning_outcome": "Given an unseen multiple-choice question on Sangam Age — Cheras, Cholas, Pandyas, Polity, Trade & Literature, the learner can interpret Sangam texts as historical sources, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M010"
+   ],
+   "microtopic_ids": [
+    "HIS-M010"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X010",
+   "tier": 2,
+   "name": "Explain the early Tamil kingdoms, their rulers, ports and society",
+   "learning_outcome": "Given an unseen multiple-choice question on Sangam Age — Cheras, Cholas, Pandyas, Polity, Trade & Literature, the learner can explain the early Tamil kingdoms, their rulers, ports and society, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M010"
+   ],
+   "microtopic_ids": [
+    "HIS-M010"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X021-A",
+   "tier": 2,
+   "name": "Explain Shivaji’s state and Maratha administration",
+   "learning_outcome": "Given an unseen multiple-choice question on Rise of the Marathas, Shivaji, Ashtapradhan, Peshwas & Regional States, the learner can explain Shivaji’s state and Maratha administration, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M021"
+   ],
+   "microtopic_ids": [
+    "HIS-M021"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X021-B",
+   "tier": 2,
+   "name": "Sequence the Anglo-Maratha wars and the Third Battle of Panipat",
+   "learning_outcome": "Given an unseen multiple-choice question on Rise of the Marathas, Shivaji, Ashtapradhan, Peshwas & Regional States, the learner can sequence the Anglo-Maratha wars and the Third Battle of Panipat, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M021"
+   ],
+   "microtopic_ids": [
+    "HIS-M021"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X021",
+   "tier": 2,
+   "name": "Compare the regional states of the eighteenth century",
+   "learning_outcome": "Given an unseen multiple-choice question on Rise of the Marathas, Shivaji, Ashtapradhan, Peshwas & Regional States, the learner can compare the regional states of the eighteenth century, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M021"
+   ],
+   "microtopic_ids": [
+    "HIS-M021"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X037-A",
+   "tier": 2,
+   "name": "Interpret rock-cut caves, stupas and pillars",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Temple Architecture (Nagara, Dravida, Vesara), Stupas, Caves & Rock-Cut Art, the learner can interpret rock-cut caves, stupas and pillars, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M037"
+   ],
+   "microtopic_ids": [
+    "HIS-M037"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X037",
+   "tier": 2,
+   "name": "Distinguish Nagara, Dravida and Vesara temple styles and their patrons",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Temple Architecture (Nagara, Dravida, Vesara), Stupas, Caves & Rock-Cut Art, the learner can distinguish Nagara, Dravida and Vesara temple styles and their patrons, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M037"
+   ],
+   "microtopic_ids": [
+    "HIS-M037"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X038-A",
+   "tier": 2,
+   "name": "Match schools of Indian painting and folk art with regions",
+   "learning_outcome": "Given an unseen multiple-choice question on Indo-Islamic & Mughal Architecture, Sculpture Schools & Indian Paintings, the learner can match schools of Indian painting and folk art with regions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M038"
+   ],
+   "microtopic_ids": [
+    "HIS-M038"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X038",
+   "tier": 2,
+   "name": "Distinguish sculpture schools and Indo-Islamic building features",
+   "learning_outcome": "Given an unseen multiple-choice question on Indo-Islamic & Mughal Architecture, Sculpture Schools & Indian Paintings, the learner can distinguish sculpture schools and Indo-Islamic building features, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M038"
+   ],
+   "microtopic_ids": [
+    "HIS-M038"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X039-A",
+   "tier": 2,
+   "name": "Identify classical languages, scripts and inscriptions",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Literature, Scripts, Classical Languages & Epigraphy, the learner can identify classical languages, scripts and inscriptions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M039"
+   ],
+   "microtopic_ids": [
+    "HIS-M039"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X039",
+   "tier": 2,
+   "name": "Match ancient and medieval works with authors and subjects",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Literature, Scripts, Classical Languages & Epigraphy, the learner can match ancient and medieval works with authors and subjects, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M039"
+   ],
+   "microtopic_ids": [
+    "HIS-M039"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X040-A",
+   "tier": 2,
+   "name": "Match classical and folk dances with States and exponents",
+   "learning_outcome": "Given an unseen multiple-choice question on Hindustani & Carnatic Music, Classical & Folk Dances, Theatre & Puppetry, the learner can match classical and folk dances with States and exponents, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M040"
+   ],
+   "microtopic_ids": [
+    "HIS-M040"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X040-B",
+   "tier": 2,
+   "name": "Identify musicians, gharanas and instruments of Indian music",
+   "learning_outcome": "Given an unseen multiple-choice question on Hindustani & Carnatic Music, Classical & Folk Dances, Theatre & Puppetry, the learner can identify musicians, gharanas and instruments of Indian music, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M040"
+   ],
+   "microtopic_ids": [
+    "HIS-M040"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X040",
+   "tier": 2,
+   "name": "Identify theatre, puppetry and martial traditions",
+   "learning_outcome": "Given an unseen multiple-choice question on Hindustani & Carnatic Music, Classical & Folk Dances, Theatre & Puppetry, the learner can identify theatre, puppetry and martial traditions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M040"
+   ],
+   "microtopic_ids": [
+    "HIS-M040"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X041",
+   "tier": 2,
+   "name": "Distinguish the schools of Indian philosophy and their key ideas",
+   "learning_outcome": "Given an unseen multiple-choice question on Six Orthodox Schools of Indian Philosophy (Shad-Darshana) & Hindu Law, the learner can distinguish the schools of Indian philosophy and their key ideas, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M041"
+   ],
+   "microtopic_ids": [
+    "HIS-M041"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X042-A",
+   "tier": 2,
+   "name": "Identify World Heritage Sites and protected monuments",
+   "learning_outcome": "Given an unseen multiple-choice question on UNESCO World Heritage Sites, Intangible Cultural Heritage & Cultural Institutions, the learner can identify World Heritage Sites and protected monuments, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M042"
+   ],
+   "microtopic_ids": [
+    "HIS-M042"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X042",
+   "tier": 2,
+   "name": "Identify living traditions, fairs and cultural institutions",
+   "learning_outcome": "Given an unseen multiple-choice question on UNESCO World Heritage Sites, Intangible Cultural Heritage & Cultural Institutions, the learner can identify living traditions, fairs and cultural institutions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M042"
+   ],
+   "microtopic_ids": [
+    "HIS-M042"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X043-A",
+   "tier": 2,
+   "name": "Sequence the Varman, Salastambha and Pala dynasties of Kamarupa",
+   "learning_outcome": "Given an unseen multiple-choice question on Pragjyotisha, Kamarupa — Varman, Mlechchha (Salastambha) & Pala Dynasties, the learner can sequence the Varman, Salastambha and Pala dynasties of Kamarupa, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M043"
+   ],
+   "microtopic_ids": [
+    "HIS-M043"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X043-B",
+   "tier": 2,
+   "name": "Evaluate inscriptions, chronicles and travellers’ accounts for early Assam",
+   "learning_outcome": "Given an unseen multiple-choice question on Pragjyotisha, Kamarupa — Varman, Mlechchha (Salastambha) & Pala Dynasties, the learner can evaluate inscriptions, chronicles and travellers’ accounts for early Assam, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M043"
+   ],
+   "microtopic_ids": [
+    "HIS-M043"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X043-C",
+   "tier": 2,
+   "name": "Match Assamese writers, works and literary periods",
+   "learning_outcome": "Given an unseen multiple-choice question on Pragjyotisha, Kamarupa — Varman, Mlechchha (Salastambha) & Pala Dynasties, the learner can match Assamese writers, works and literary periods, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M043"
+   ],
+   "microtopic_ids": [
+    "HIS-M043"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X043",
+   "tier": 2,
+   "name": "Explain early Assam’s society, economy and administration",
+   "learning_outcome": "Given an unseen multiple-choice question on Pragjyotisha, Kamarupa — Varman, Mlechchha (Salastambha) & Pala Dynasties, the learner can explain early Assam’s society, economy and administration, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M043"
+   ],
+   "microtopic_ids": [
+    "HIS-M043"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X044-A",
+   "tier": 2,
+   "name": "Sequence Ahom kings, reigns and succession",
+   "learning_outcome": "Given an unseen multiple-choice question on Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat), the learner can sequence Ahom kings, reigns and succession, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M044"
+   ],
+   "microtopic_ids": [
+    "HIS-M044"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X044-B",
+   "tier": 2,
+   "name": "Explain the paik and khel system and Ahom offices",
+   "learning_outcome": "Given an unseen multiple-choice question on Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat), the learner can explain the paik and khel system and Ahom offices, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M044"
+   ],
+   "microtopic_ids": [
+    "HIS-M044"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X044-C",
+   "tier": 2,
+   "name": "Explain the Ahom–Mughal wars and Ahom campaigns",
+   "learning_outcome": "Given an unseen multiple-choice question on Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat), the learner can explain the Ahom–Mughal wars and Ahom campaigns, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M044"
+   ],
+   "microtopic_ids": [
+    "HIS-M044"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X044-D",
+   "tier": 2,
+   "name": "Identify Ahom monuments, maidams, tanks and temples",
+   "learning_outcome": "Given an unseen multiple-choice question on Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat), the learner can identify Ahom monuments, maidams, tanks and temples, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M044"
+   ],
+   "microtopic_ids": [
+    "HIS-M044"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X044-E",
+   "tier": 2,
+   "name": "Use Buranjis and modern historians of the Ahom period",
+   "learning_outcome": "Given an unseen multiple-choice question on Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat), the learner can use Buranjis and modern historians of the Ahom period, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M044"
+   ],
+   "microtopic_ids": [
+    "HIS-M044"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X044",
+   "tier": 2,
+   "name": "Explain Ahom religion, society, calendar and coinage",
+   "learning_outcome": "Given an unseen multiple-choice question on Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat), the learner can explain Ahom religion, society, calendar and coinage, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M044"
+   ],
+   "microtopic_ids": [
+    "HIS-M044"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X045-A",
+   "tier": 2,
+   "name": "Explain the Koch kingdom under Biswa Singha, Naranarayan and Chilarai",
+   "learning_outcome": "Given an unseen multiple-choice question on Chutia, Kachari (Dimasa), Koch & Contemporary Northeast Kingdoms, the learner can explain the Koch kingdom under Biswa Singha, Naranarayan and Chilarai, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M045"
+   ],
+   "microtopic_ids": [
+    "HIS-M045"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X045-B",
+   "tier": 2,
+   "name": "Explain the Chutia, Dimasa-Kachari, Jaintia and Barobhuyan polities",
+   "learning_outcome": "Given an unseen multiple-choice question on Chutia, Kachari (Dimasa), Koch & Contemporary Northeast Kingdoms, the learner can explain the Chutia, Dimasa-Kachari, Jaintia and Barobhuyan polities, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M045"
+   ],
+   "microtopic_ids": [
+    "HIS-M045"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X045",
+   "tier": 2,
+   "name": "Identify North-East communities and their traditions",
+   "learning_outcome": "Given an unseen multiple-choice question on Chutia, Kachari (Dimasa), Koch & Contemporary Northeast Kingdoms, the learner can identify North-East communities and their traditions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M045"
+   ],
+   "microtopic_ids": [
+    "HIS-M045"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X046-A",
+   "tier": 2,
+   "name": "Match the works of Sankardev, Madhavdev and their circle",
+   "learning_outcome": "Given an unseen multiple-choice question on Neo-Vaishnavite Movement (Sankardeva, Madhavdeva), Sattras & Assamese Literature, the learner can match the works of Sankardev, Madhavdev and their circle, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M046"
+   ],
+   "microtopic_ids": [
+    "HIS-M046"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X046-B",
+   "tier": 2,
+   "name": "Distinguish satras, samhatis and their founders",
+   "learning_outcome": "Given an unseen multiple-choice question on Neo-Vaishnavite Movement (Sankardeva, Madhavdeva), Sattras & Assamese Literature, the learner can distinguish satras, samhatis and their founders, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M046"
+   ],
+   "microtopic_ids": [
+    "HIS-M046"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X046",
+   "tier": 2,
+   "name": "Explain the ideas and social effect of the neo-Vaishnavite movement",
+   "learning_outcome": "Given an unseen multiple-choice question on Neo-Vaishnavite Movement (Sankardeva, Madhavdeva), Sattras & Assamese Literature, the learner can explain the ideas and social effect of the neo-Vaishnavite movement, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M046"
+   ],
+   "microtopic_ids": [
+    "HIS-M046"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X047-A",
+   "tier": 2,
+   "name": "Sequence the Moamoria uprising, Burmese invasions and the Treaty of Yandabo",
+   "learning_outcome": "Given an unseen multiple-choice question on Moamoria Rebellion, Burmese Invasions, Treaty of Yandabo (1826) & British Administration, the learner can sequence the Moamoria uprising, Burmese invasions and the Treaty of Yandabo, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M047"
+   ],
+   "microtopic_ids": [
+    "HIS-M047"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X047",
+   "tier": 2,
+   "name": "Explain early British administration and enterprise in Assam",
+   "learning_outcome": "Given an unseen multiple-choice question on Moamoria Rebellion, Burmese Invasions, Treaty of Yandabo (1826) & British Administration, the learner can explain early British administration and enterprise in Assam, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M047"
+   ],
+   "microtopic_ids": [
+    "HIS-M047"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X048-A",
+   "tier": 2,
+   "name": "Sequence anti-British risings and peasant movements in Assam",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam in 1857, Peasant Uprisings (Phulaguri, Patharughat) & Freedom Movement, the learner can sequence anti-British risings and peasant movements in Assam, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M048"
+   ],
+   "microtopic_ids": [
+    "HIS-M048"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X048-B",
+   "tier": 2,
+   "name": "Explain Assam’s part in Non-Cooperation, Civil Disobedience and Quit India",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam in 1857, Peasant Uprisings (Phulaguri, Patharughat) & Freedom Movement, the learner can explain Assam’s part in Non-Cooperation, Civil Disobedience and Quit India, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M048"
+   ],
+   "microtopic_ids": [
+    "HIS-M048"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X048-C",
+   "tier": 2,
+   "name": "Match associations, newspapers and students’ bodies with founders",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam in 1857, Peasant Uprisings (Phulaguri, Patharughat) & Freedom Movement, the learner can match associations, newspapers and students’ bodies with founders, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M048"
+   ],
+   "microtopic_ids": [
+    "HIS-M048"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X048",
+   "tier": 2,
+   "name": "Identify modern Assam’s leaders and public life",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam in 1857, Peasant Uprisings (Phulaguri, Patharughat) & Freedom Movement, the learner can identify modern Assam’s leaders and public life, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M048"
+   ],
+   "microtopic_ids": [
+    "HIS-M048"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X049-A",
+   "tier": 2,
+   "name": "Match eminent people of Assam with work, titles and sobriquets",
+   "learning_outcome": "Given an unseen multiple-choice question on Important Personalities, Monuments (Moidams, Rang Ghar, Talatal Ghar) & Buranjis, the learner can match eminent people of Assam with work, titles and sobriquets, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M049"
+   ],
+   "microtopic_ids": [
+    "HIS-M049"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X049",
+   "tier": 2,
+   "name": "Identify historic places, monuments and buranjis of Assam",
+   "learning_outcome": "Given an unseen multiple-choice question on Important Personalities, Monuments (Moidams, Rang Ghar, Talatal Ghar) & Buranjis, the learner can identify historic places, monuments and buranjis of Assam, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M049"
+   ],
+   "microtopic_ids": [
+    "HIS-M049"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X050-A",
+   "tier": 2,
+   "name": "Match festivals of Assam and the North-East with communities",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam & Northeast Festivals, Dances (Sattriya, Bihu), Textiles & Tribes, the learner can match festivals of Assam and the North-East with communities, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M050"
+   ],
+   "microtopic_ids": [
+    "HIS-M050"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X050-B",
+   "tier": 2,
+   "name": "Match dances, songs and instruments with communities",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam & Northeast Festivals, Dances (Sattriya, Bihu), Textiles & Tribes, the learner can match dances, songs and instruments with communities, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M050"
+   ],
+   "microtopic_ids": [
+    "HIS-M050"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X050-C",
+   "tier": 2,
+   "name": "Identify textiles, dress, crafts and jewellery of the region",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam & Northeast Festivals, Dances (Sattriya, Bihu), Textiles & Tribes, the learner can identify textiles, dress, crafts and jewellery of the region, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M050"
+   ],
+   "microtopic_ids": [
+    "HIS-M050"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X050-D",
+   "tier": 2,
+   "name": "Describe tribes of the North-East: customs, institutions and beliefs",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam & Northeast Festivals, Dances (Sattriya, Bihu), Textiles & Tribes, the learner can describe tribes of the North-East: customs, institutions and beliefs, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M050"
+   ],
+   "microtopic_ids": [
+    "HIS-M050"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "HIS-X050",
+   "tier": 2,
+   "name": "Identify food, film and everyday culture of Assam",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam & Northeast Festivals, Dances (Sattriya, Bihu), Textiles & Tribes, the learner can identify food, film and everyday culture of Assam, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "HIS-M050"
+   ],
+   "microtopic_ids": [
+    "HIS-M050"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X013-A",
+   "tier": 2,
+   "name": "Explain coral reefs: conditions, types and location",
+   "learning_outcome": "Given an unseen multiple-choice question on Coral Reefs, Marine Resources & Sea-Level Dynamics, the learner can explain coral reefs: conditions, types and location, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M013"
+   ],
+   "microtopic_ids": [
+    "GEO-M013"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X013-B",
+   "tier": 2,
+   "name": "Identify Indian research in the Arctic and Antarctic",
+   "learning_outcome": "Given an unseen multiple-choice question on Coral Reefs, Marine Resources & Sea-Level Dynamics, the learner can identify Indian research in the Arctic and Antarctic, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M013"
+   ],
+   "microtopic_ids": [
+    "GEO-M013"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X013",
+   "tier": 2,
+   "name": "Explain ocean resources, fishing grounds and sea-level change",
+   "learning_outcome": "Given an unseen multiple-choice question on Coral Reefs, Marine Resources & Sea-Level Dynamics, the learner can explain ocean resources, fishing grounds and sea-level change, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M013"
+   ],
+   "microtopic_ids": [
+    "GEO-M013"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X014-A",
+   "tier": 2,
+   "name": "Use latitude, longitude and time zones to work out position and time",
+   "learning_outcome": "Given an unseen multiple-choice question on Latitudes, Longitudes, Time Zones, Earth Motions & Borders, the learner can use latitude, longitude and time zones to work out position and time, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M014"
+   ],
+   "microtopic_ids": [
+    "GEO-M014"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X014-B",
+   "tier": 2,
+   "name": "Explain rotation, revolution, seasons and eclipses",
+   "learning_outcome": "Given an unseen multiple-choice question on Latitudes, Longitudes, Time Zones, Earth Motions & Borders, the learner can explain rotation, revolution, seasons and eclipses, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M014"
+   ],
+   "microtopic_ids": [
+    "GEO-M014"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X014",
+   "tier": 2,
+   "name": "Interpret maps, scales, distances and boundary lines",
+   "learning_outcome": "Given an unseen multiple-choice question on Latitudes, Longitudes, Time Zones, Earth Motions & Borders, the learner can interpret maps, scales, distances and boundary lines, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M014"
+   ],
+   "microtopic_ids": [
+    "GEO-M014"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X015-A",
+   "tier": 2,
+   "name": "Locate the world’s mountains, peaks and volcanoes",
+   "learning_outcome": "Given an unseen multiple-choice question on World Mountains, Plateaus, Plains, Deserts & Grasslands, the learner can locate the world’s mountains, peaks and volcanoes, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M015"
+   ],
+   "microtopic_ids": [
+    "GEO-M015"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X015-B",
+   "tier": 2,
+   "name": "Locate the world’s deserts and explain where they form",
+   "learning_outcome": "Given an unseen multiple-choice question on World Mountains, Plateaus, Plains, Deserts & Grasslands, the learner can locate the world’s deserts and explain where they form, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M015"
+   ],
+   "microtopic_ids": [
+    "GEO-M015"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X015-C",
+   "tier": 2,
+   "name": "Match grasslands with continents",
+   "learning_outcome": "Given an unseen multiple-choice question on World Mountains, Plateaus, Plains, Deserts & Grasslands, the learner can match grasslands with continents, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M015"
+   ],
+   "microtopic_ids": [
+    "GEO-M015"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X015",
+   "tier": 2,
+   "name": "Identify plateaus, plains and landlocked regions",
+   "learning_outcome": "Given an unseen multiple-choice question on World Mountains, Plateaus, Plains, Deserts & Grasslands, the learner can identify plateaus, plains and landlocked regions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M015"
+   ],
+   "microtopic_ids": [
+    "GEO-M015"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X016-A",
+   "tier": 2,
+   "name": "Trace major world rivers: source, course and mouth",
+   "learning_outcome": "Given an unseen multiple-choice question on World Rivers, Lakes, Seas, Straits, Canals & Islands, the learner can trace major world rivers: source, course and mouth, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M016"
+   ],
+   "microtopic_ids": [
+    "GEO-M016"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X016-B",
+   "tier": 2,
+   "name": "Locate straits, canals and gulfs and the waters they join",
+   "learning_outcome": "Given an unseen multiple-choice question on World Rivers, Lakes, Seas, Straits, Canals & Islands, the learner can locate straits, canals and gulfs and the waters they join, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M016"
+   ],
+   "microtopic_ids": [
+    "GEO-M016"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X016-C",
+   "tier": 2,
+   "name": "Locate seas and lakes and the countries on them",
+   "learning_outcome": "Given an unseen multiple-choice question on World Rivers, Lakes, Seas, Straits, Canals & Islands, the learner can locate seas and lakes and the countries on them, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M016"
+   ],
+   "microtopic_ids": [
+    "GEO-M016"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X016",
+   "tier": 2,
+   "name": "Locate islands, port cities and countries by size and position",
+   "learning_outcome": "Given an unseen multiple-choice question on World Rivers, Lakes, Seas, Straits, Canals & Islands, the learner can locate islands, port cities and countries by size and position, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M016"
+   ],
+   "microtopic_ids": [
+    "GEO-M016"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X017-A",
+   "tier": 2,
+   "name": "Match countries with capitals, currencies and old names",
+   "learning_outcome": "Given an unseen multiple-choice question on Countries, Capitals, Geopolitical Boundaries & Continents, the learner can match countries with capitals, currencies and old names, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M017"
+   ],
+   "microtopic_ids": [
+    "GEO-M017"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X017-B",
+   "tier": 2,
+   "name": "Identify international boundaries, neighbours and disputed areas",
+   "learning_outcome": "Given an unseen multiple-choice question on Countries, Capitals, Geopolitical Boundaries & Continents, the learner can identify international boundaries, neighbours and disputed areas, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M017"
+   ],
+   "microtopic_ids": [
+    "GEO-M017"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X017-C",
+   "tier": 2,
+   "name": "Identify landlocked, island and coastal States and countries",
+   "learning_outcome": "Given an unseen multiple-choice question on Countries, Capitals, Geopolitical Boundaries & Continents, the learner can identify landlocked, island and coastal States and countries, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M017"
+   ],
+   "microtopic_ids": [
+    "GEO-M017"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X017-D",
+   "tier": 2,
+   "name": "Locate Indian States, cities, and places of note",
+   "learning_outcome": "Given an unseen multiple-choice question on Countries, Capitals, Geopolitical Boundaries & Continents, the learner can locate Indian States, cities, and places of note, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M017"
+   ],
+   "microtopic_ids": [
+    "GEO-M017"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X017",
+   "tier": 2,
+   "name": "Locate countries and places in the news on a world map",
+   "learning_outcome": "Given an unseen multiple-choice question on Countries, Capitals, Geopolitical Boundaries & Continents, the learner can locate countries and places in the news on a world map, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M017"
+   ],
+   "microtopic_ids": [
+    "GEO-M017"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X026-A",
+   "tier": 2,
+   "name": "Match crops with climate, soil and season",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Cropping Seasons, Major Crops & Agro-Climatic Regions, the learner can match crops with climate, soil and season, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M026"
+   ],
+   "microtopic_ids": [
+    "GEO-M026"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X026-B",
+   "tier": 2,
+   "name": "Identify leading crop-producing States and countries",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Cropping Seasons, Major Crops & Agro-Climatic Regions, the learner can identify leading crop-producing States and countries, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M026"
+   ],
+   "microtopic_ids": [
+    "GEO-M026"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X026",
+   "tier": 2,
+   "name": "Explain cropping pattern, intensity and farm systems",
+   "learning_outcome": "Given an unseen multiple-choice question on Indian Cropping Seasons, Major Crops & Agro-Climatic Regions, the learner can explain cropping pattern, intensity and farm systems, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M026"
+   ],
+   "microtopic_ids": [
+    "GEO-M026"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X027-A",
+   "tier": 2,
+   "name": "Match dams and river-valley projects with rivers and States",
+   "learning_outcome": "Given an unseen multiple-choice question on Irrigation Systems, Canals, Micro-Irrigation & Land Degradation, the learner can match dams and river-valley projects with rivers and States, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M027"
+   ],
+   "microtopic_ids": [
+    "GEO-M027"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X027",
+   "tier": 2,
+   "name": "Compare canal, tank, well and drip irrigation and their effects",
+   "learning_outcome": "Given an unseen multiple-choice question on Irrigation Systems, Canals, Micro-Irrigation & Land Degradation, the learner can compare canal, tank, well and drip irrigation and their effects, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M027"
+   ],
+   "microtopic_ids": [
+    "GEO-M027"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X028-A",
+   "tier": 2,
+   "name": "Match metallic ores with States, belts and leading producers",
+   "learning_outcome": "Given an unseen multiple-choice question on Metallic, Non-Metallic & Critical Minerals of India & World, the learner can match metallic ores with States, belts and leading producers, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M028"
+   ],
+   "microtopic_ids": [
+    "GEO-M028"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X028-B",
+   "tier": 2,
+   "name": "Identify critical, atomic and rare-earth minerals",
+   "learning_outcome": "Given an unseen multiple-choice question on Metallic, Non-Metallic & Critical Minerals of India & World, the learner can identify critical, atomic and rare-earth minerals, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M028"
+   ],
+   "microtopic_ids": [
+    "GEO-M028"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X028",
+   "tier": 2,
+   "name": "Identify non-metallic minerals, mining policy and mineral regions",
+   "learning_outcome": "Given an unseen multiple-choice question on Metallic, Non-Metallic & Critical Minerals of India & World, the learner can identify non-metallic minerals, mining policy and mineral regions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M028"
+   ],
+   "microtopic_ids": [
+    "GEO-M028"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X029-A",
+   "tier": 2,
+   "name": "Locate coal, petroleum and gas fields and refineries",
+   "learning_outcome": "Given an unseen multiple-choice question on Energy Resources: Coal, Petroleum, Natural Gas, Nuclear & Renewables, the learner can locate coal, petroleum and gas fields and refineries, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M029"
+   ],
+   "microtopic_ids": [
+    "GEO-M029"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X029-B",
+   "tier": 2,
+   "name": "Compare nuclear, solar, wind, tidal and geothermal energy",
+   "learning_outcome": "Given an unseen multiple-choice question on Energy Resources: Coal, Petroleum, Natural Gas, Nuclear & Renewables, the learner can compare nuclear, solar, wind, tidal and geothermal energy, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M029"
+   ],
+   "microtopic_ids": [
+    "GEO-M029"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X029",
+   "tier": 2,
+   "name": "Interpret power generation and energy use",
+   "learning_outcome": "Given an unseen multiple-choice question on Energy Resources: Coal, Petroleum, Natural Gas, Nuclear & Renewables, the learner can interpret power generation and energy use, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M029"
+   ],
+   "microtopic_ids": [
+    "GEO-M029"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X030-A",
+   "tier": 2,
+   "name": "Compare road, rail, water and air transport networks",
+   "learning_outcome": "Given an unseen multiple-choice question on Industrial Regions, Manufacturing & Transport Networks, the learner can compare road, rail, water and air transport networks, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M030"
+   ],
+   "microtopic_ids": [
+    "GEO-M030"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X030",
+   "tier": 2,
+   "name": "Explain the location of industries and industrial regions",
+   "learning_outcome": "Given an unseen multiple-choice question on Industrial Regions, Manufacturing & Transport Networks, the learner can explain the location of industries and industrial regions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M030"
+   ],
+   "microtopic_ids": [
+    "GEO-M030"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X031-A",
+   "tier": 2,
+   "name": "Interpret census figures: density, sex ratio, literacy and growth",
+   "learning_outcome": "Given an unseen multiple-choice question on Population Distribution, Growth, Census 2011 Trends & Migration, the learner can interpret census figures: density, sex ratio, literacy and growth, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M031"
+   ],
+   "microtopic_ids": [
+    "GEO-M031"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X031",
+   "tier": 2,
+   "name": "Explain population change, transition and migration",
+   "learning_outcome": "Given an unseen multiple-choice question on Population Distribution, Growth, Census 2011 Trends & Migration, the learner can explain population change, transition and migration, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M031"
+   ],
+   "microtopic_ids": [
+    "GEO-M031"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X032-A",
+   "tier": 2,
+   "name": "Match tribes and peoples with their regions",
+   "learning_outcome": "Given an unseen multiple-choice question on Human Settlements, Urbanisation & World/Indian Tribes, the learner can match tribes and peoples with their regions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M032"
+   ],
+   "microtopic_ids": [
+    "GEO-M032"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X032",
+   "tier": 2,
+   "name": "Explain settlement types, towns and urban growth",
+   "learning_outcome": "Given an unseen multiple-choice question on Human Settlements, Urbanisation & World/Indian Tribes, the learner can explain settlement types, towns and urban growth, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M032"
+   ],
+   "microtopic_ids": [
+    "GEO-M032"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X033-A",
+   "tier": 2,
+   "name": "Locate hills, plateaus and peaks of Assam and the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Physiography, Geology & Seismic Hazards of Assam & Northeast, the learner can locate hills, plateaus and peaks of Assam and the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M033"
+   ],
+   "microtopic_ids": [
+    "GEO-M033"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X033-B",
+   "tier": 2,
+   "name": "Explain earthquakes, faults and geology of the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Physiography, Geology & Seismic Hazards of Assam & Northeast, the learner can explain earthquakes, faults and geology of the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M033"
+   ],
+   "microtopic_ids": [
+    "GEO-M033"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X033",
+   "tier": 2,
+   "name": "Describe the plains, valleys, lakes and borders of the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Physiography, Geology & Seismic Hazards of Assam & Northeast, the learner can describe the plains, valleys, lakes and borders of the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M033"
+   ],
+   "microtopic_ids": [
+    "GEO-M033"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X034-A",
+   "tier": 2,
+   "name": "Trace the tributaries of the Brahmaputra and Barak",
+   "learning_outcome": "Given an unseen multiple-choice question on Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods, the learner can trace the tributaries of the Brahmaputra and Barak, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M034"
+   ],
+   "microtopic_ids": [
+    "GEO-M034"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X034-B",
+   "tier": 2,
+   "name": "Explain floods, erosion, Majuli and river engineering in Assam",
+   "learning_outcome": "Given an unseen multiple-choice question on Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods, the learner can explain floods, erosion, Majuli and river engineering in Assam, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M034"
+   ],
+   "microtopic_ids": [
+    "GEO-M034"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X034",
+   "tier": 2,
+   "name": "Describe the course, gradient and basin of the Brahmaputra",
+   "learning_outcome": "Given an unseen multiple-choice question on Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods, the learner can describe the course, gradient and basin of the Brahmaputra, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M034"
+   ],
+   "microtopic_ids": [
+    "GEO-M034"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X035-A",
+   "tier": 2,
+   "name": "Describe the climate and rainfall of Assam and the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Climate, Soils, Forests & Biodiversity of Assam & Northeast, the learner can describe the climate and rainfall of Assam and the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M035"
+   ],
+   "microtopic_ids": [
+    "GEO-M035"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X035-B",
+   "tier": 2,
+   "name": "Describe soils and forests of Assam and the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Climate, Soils, Forests & Biodiversity of Assam & Northeast, the learner can describe soils and forests of Assam and the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M035"
+   ],
+   "microtopic_ids": [
+    "GEO-M035"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X035-C",
+   "tier": 2,
+   "name": "Identify wildlife, wetlands and protected areas of the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Climate, Soils, Forests & Biodiversity of Assam & Northeast, the learner can identify wildlife, wetlands and protected areas of the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M035"
+   ],
+   "microtopic_ids": [
+    "GEO-M035"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X035",
+   "tier": 2,
+   "name": "Relate environment and people in the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Climate, Soils, Forests & Biodiversity of Assam & Northeast, the learner can relate environment and people in the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M035"
+   ],
+   "microtopic_ids": [
+    "GEO-M035"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X036",
+   "tier": 2,
+   "name": "Explain tea, rice, silk and plantation farming in Assam",
+   "learning_outcome": "Given an unseen multiple-choice question on Agriculture, Tea, Handloom & Plantation Economy of Assam, the learner can explain tea, rice, silk and plantation farming in Assam, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M036"
+   ],
+   "microtopic_ids": [
+    "GEO-M036"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X037",
+   "tier": 2,
+   "name": "Locate oil, coal, limestone and power projects of the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Minerals, Oil, Coal, Energy & Industries of Assam & Northeast, the learner can locate oil, coal, limestone and power projects of the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M037"
+   ],
+   "microtopic_ids": [
+    "GEO-M037"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X038-A",
+   "tier": 2,
+   "name": "Match Assam’s districts, headquarters and boundaries",
+   "learning_outcome": "Given an unseen multiple-choice question on Population, Tribes, Districts, Boundaries & Human Geography of Assam, the learner can match Assam’s districts, headquarters and boundaries, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M038"
+   ],
+   "microtopic_ids": [
+    "GEO-M038"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X038-B",
+   "tier": 2,
+   "name": "Interpret Assam’s population, literacy and density figures",
+   "learning_outcome": "Given an unseen multiple-choice question on Population, Tribes, Districts, Boundaries & Human Geography of Assam, the learner can interpret Assam’s population, literacy and density figures, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M038"
+   ],
+   "microtopic_ids": [
+    "GEO-M038"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X038-C",
+   "tier": 2,
+   "name": "Match communities of Assam and the North-East with places and customs",
+   "learning_outcome": "Given an unseen multiple-choice question on Population, Tribes, Districts, Boundaries & Human Geography of Assam, the learner can match communities of Assam and the North-East with places and customs, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M038"
+   ],
+   "microtopic_ids": [
+    "GEO-M038"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X038",
+   "tier": 2,
+   "name": "Identify institutions, transport and State formation in the North-East",
+   "learning_outcome": "Given an unseen multiple-choice question on Population, Tribes, Districts, Boundaries & Human Geography of Assam, the learner can identify institutions, transport and State formation in the North-East, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M038"
+   ],
+   "microtopic_ids": [
+    "GEO-M038"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X002",
+   "tier": 2,
+   "name": "Compare capitalist, socialist and mixed economies and their thinkers",
+   "learning_outcome": "Given an unseen multiple-choice question on Economic Systems: Capitalist, Socialist & Mixed Economy, the learner can compare capitalist, socialist and mixed economies and their thinkers, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M002"
+   ],
+   "microtopic_ids": [
+    "ECO-M002"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X019-A",
+   "tier": 2,
+   "name": "Compare digital payment systems: UPI, NEFT, RTGS, cards",
+   "learning_outcome": "Given an unseen multiple-choice question on Cryptocurrency, Blockchain, NFTs & CBDC (Digital Rupee), the learner can compare digital payment systems: UPI, NEFT, RTGS, cards, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M019"
+   ],
+   "microtopic_ids": [
+    "ECO-M019"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X019",
+   "tier": 2,
+   "name": "Distinguish cryptocurrencies, blockchain tokens and central bank digital currency",
+   "learning_outcome": "Given an unseen multiple-choice question on Cryptocurrency, Blockchain, NFTs & CBDC (Digital Rupee), the learner can distinguish cryptocurrencies, blockchain tokens and central bank digital currency, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M019"
+   ],
+   "microtopic_ids": [
+    "ECO-M019"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X031",
+   "tier": 2,
+   "name": "Interpret business cycles and shapes of recovery",
+   "learning_outcome": "Given an unseen multiple-choice question on Business Cycles & Economic Recovery Shapes, the learner can interpret business cycles and shapes of recovery, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M031"
+   ],
+   "microtopic_ids": [
+    "ECO-M031"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X032",
+   "tier": 2,
+   "name": "Distinguish money-market instruments",
+   "learning_outcome": "Given an unseen multiple-choice question on Money Market Instruments (T-Bills, CP, CD, Call Money), the learner can distinguish money-market instruments, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M032"
+   ],
+   "microtopic_ids": [
+    "ECO-M032"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X033-A",
+   "tier": 2,
+   "name": "Compare bonds, G-Secs and gold bonds",
+   "learning_outcome": "Given an unseen multiple-choice question on Capital Market, Equities, Bonds, G-Secs & Sovereign Gold Bonds, the learner can compare bonds, G-Secs and gold bonds, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M033"
+   ],
+   "microtopic_ids": [
+    "ECO-M033"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X033",
+   "tier": 2,
+   "name": "Explain shares, exchanges, indices and investor terms",
+   "learning_outcome": "Given an unseen multiple-choice question on Capital Market, Equities, Bonds, G-Secs & Sovereign Gold Bonds, the learner can explain shares, exchanges, indices and investor terms, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M033"
+   ],
+   "microtopic_ids": [
+    "ECO-M033"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X034",
+   "tier": 2,
+   "name": "Explain SEBI’s role, mutual funds, derivatives and rating agencies",
+   "learning_outcome": "Given an unseen multiple-choice question on SEBI, Mutual Funds, Derivatives & FSDC, the learner can explain SEBI’s role, mutual funds, derivatives and rating agencies, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M034"
+   ],
+   "microtopic_ids": [
+    "ECO-M034"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X035",
+   "tier": 2,
+   "name": "Explain insurance and pension bodies and schemes",
+   "learning_outcome": "Given an unseen multiple-choice question on Insurance Sector, IRDAI & Pension Reforms (PFRDA, NPS, EPFO), the learner can explain insurance and pension bodies and schemes, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M035"
+   ],
+   "microtopic_ids": [
+    "ECO-M035"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X049",
+   "tier": 2,
+   "name": "Distinguish the IMF, the World Bank Group and their instruments",
+   "learning_outcome": "Given an unseen multiple-choice question on IMF, World Bank Group & Bretton Woods Institutions, the learner can distinguish the IMF, the World Bank Group and their instruments, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M049"
+   ],
+   "microtopic_ids": [
+    "ECO-M049"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X051",
+   "tier": 2,
+   "name": "Compare multilateral banks, G20 and trade blocs",
+   "learning_outcome": "Given an unseen multiple-choice question on Multilateral Banks (ADB, NDB, AIIB), G20 & Regional FTAs, the learner can compare multilateral banks, G20 and trade blocs, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M051"
+   ],
+   "microtopic_ids": [
+    "ECO-M051"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X056",
+   "tier": 2,
+   "name": "Interpret demographic indicators and the demographic dividend",
+   "learning_outcome": "Given an unseen multiple-choice question on Demographics, Census Indicators & Age-Sex Pyramid, the learner can interpret demographic indicators and the demographic dividend, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M056"
+   ],
+   "microtopic_ids": [
+    "ECO-M056"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X065",
+   "tier": 2,
+   "name": "Compare infrastructure and investment models such as PPP, BOT and HAM",
+   "learning_outcome": "Given an unseen multiple-choice question on Infrastructure, Energy, Telecom & Investment Models (PPP, BOT, HAM), the learner can compare infrastructure and investment models such as PPP, BOT and HAM, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M065"
+   ],
+   "microtopic_ids": [
+    "ECO-M065"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X067-A",
+   "tier": 2,
+   "name": "Match school and higher-education programmes with their design",
+   "learning_outcome": "Given an unseen multiple-choice question on Flagship Union Welfare Schemes: Health, Housing, Sanitation & Education, the learner can match school and higher-education programmes with their design, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M067"
+   ],
+   "microtopic_ids": [
+    "ECO-M067"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X067-B",
+   "tier": 2,
+   "name": "Match health and nutrition programmes with their design",
+   "learning_outcome": "Given an unseen multiple-choice question on Flagship Union Welfare Schemes: Health, Housing, Sanitation & Education, the learner can match health and nutrition programmes with their design, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M067"
+   ],
+   "microtopic_ids": [
+    "ECO-M067"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X067",
+   "tier": 2,
+   "name": "Match housing, sanitation, transfer and inclusion schemes with their design",
+   "learning_outcome": "Given an unseen multiple-choice question on Flagship Union Welfare Schemes: Health, Housing, Sanitation & Education, the learner can match housing, sanitation, transfer and inclusion schemes with their design, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M067"
+   ],
+   "microtopic_ids": [
+    "ECO-M067"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X068-A",
+   "tier": 2,
+   "name": "Interpret Assam’s development indicators and SDG performance",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Macro Economy, GSDP, Sectoral Structure & Demographics, the learner can interpret Assam’s development indicators and SDG performance, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M068"
+   ],
+   "microtopic_ids": [
+    "ECO-M068"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X068",
+   "tier": 2,
+   "name": "Explain Assam’s economy, investment and new industry",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Macro Economy, GSDP, Sectoral Structure & Demographics, the learner can explain Assam’s economy, investment and new industry, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M068"
+   ],
+   "microtopic_ids": [
+    "ECO-M068"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X069-A",
+   "tier": 2,
+   "name": "Explain Assam’s tea, silk, bamboo and handicraft sectors",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Agriculture, Tea, Bamboo, Sericulture & Allied Sectors, the learner can explain Assam’s tea, silk, bamboo and handicraft sectors, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M069"
+   ],
+   "microtopic_ids": [
+    "ECO-M069"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X069",
+   "tier": 2,
+   "name": "Explain Assam’s crops, livestock and rural livelihoods",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Agriculture, Tea, Bamboo, Sericulture & Allied Sectors, the learner can explain Assam’s crops, livestock and rural livelihoods, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M069"
+   ],
+   "microtopic_ids": [
+    "ECO-M069"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X070",
+   "tier": 2,
+   "name": "Explain Assam’s oil, gas, power, waterways and connectivity",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Petroleum, Gas Cracker, Power, Waterways & Connectivity, the learner can explain Assam’s oil, gas, power, waterways and connectivity, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M070"
+   ],
+   "microtopic_ids": [
+    "ECO-M070"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X071",
+   "tier": 2,
+   "name": "Interpret Assam’s budget, taxes and planning",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam State Finances, Budget, Taxation & Planning, the learner can interpret Assam’s budget, taxes and planning, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M071"
+   ],
+   "microtopic_ids": [
+    "ECO-M071"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ECO-X072",
+   "tier": 2,
+   "name": "Match Assam’s welfare and livelihood schemes with aims and beneficiaries",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Flagship Welfare, Livelihood & Entrepreneurship Schemes, the learner can match Assam’s welfare and livelihood schemes with aims and beneficiaries, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ECO-M072"
+   ],
+   "microtopic_ids": [
+    "ECO-M072"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ENV-X012",
+   "tier": 2,
+   "name": "Match India’s protected areas with States, rivers and species",
+   "learning_outcome": "Given an unseen multiple-choice question on National Parks, Wildlife Sanctuaries & Conservation/Community Reserves, the learner can match India’s protected areas with States, rivers and species, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ENV-M012"
+   ],
+   "microtopic_ids": [
+    "ENV-M012"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ENV-X027-A",
+   "tier": 2,
+   "name": "Match Assam’s parks and sanctuaries with districts and rivers",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam's National Parks, Wildlife Sanctuaries, Tiger & Elephant Reserves, the learner can match Assam’s parks and sanctuaries with districts and rivers, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ENV-M027"
+   ],
+   "microtopic_ids": [
+    "ENV-M027"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "ENV-X027",
+   "tier": 2,
+   "name": "Explain wildlife conservation cases in Assam",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam's National Parks, Wildlife Sanctuaries, Tiger & Elephant Reserves, the learner can explain wildlife conservation cases in Assam, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "ENV-M027"
+   ],
+   "microtopic_ids": [
+    "ENV-M027"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "GEO-X022",
+   "tier": 2,
+   "name": "Explain the Indian monsoon, ENSO and the Indian Ocean Dipole",
+   "learning_outcome": "Given an unseen multiple-choice question on Mechanism of the Indian Monsoon, ENSO & IOD, the learner can explain the Indian monsoon, ENSO and the Indian Ocean Dipole, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "GEO-M022"
+   ],
+   "microtopic_ids": [
+    "GEO-M022"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X005",
+   "tier": 2,
+   "name": "Compare the Crown-rule Acts from 1861 to 1947 and what the Constitution kept",
+   "learning_outcome": "Given an unseen multiple-choice question on Crown Rule Acts (1861–1947), the learner can compare the Crown-rule Acts from 1861 to 1947 and what the Constitution kept, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M005"
+   ],
+   "microtopic_ids": [
+    "POL-M005"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X010-A",
+   "tier": 2,
+   "name": "Rank civilian honours and the order of precedence",
+   "learning_outcome": "Given an unseen multiple-choice question on National Symbols, Flag Code & Protocol, the learner can rank civilian honours and the order of precedence, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M010"
+   ],
+   "microtopic_ids": [
+    "POL-M010"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X010",
+   "tier": 2,
+   "name": "Apply the Flag Code and identify national symbols",
+   "learning_outcome": "Given an unseen multiple-choice question on National Symbols, Flag Code & Protocol, the learner can apply the Flag Code and identify national symbols, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M010"
+   ],
+   "microtopic_ids": [
+    "POL-M010"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X058-A",
+   "tier": 2,
+   "name": "Explain the Comptroller and Auditor General’s role and independence",
+   "learning_outcome": "Given an unseen multiple-choice question on CAG, UPSC, SPSC & Joint PSC, the learner can explain the Comptroller and Auditor General’s role and independence, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M058"
+   ],
+   "microtopic_ids": [
+    "POL-M058"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X058",
+   "tier": 2,
+   "name": "Explain Public Service Commissions and the protection of civil servants",
+   "learning_outcome": "Given an unseen multiple-choice question on CAG, UPSC, SPSC & Joint PSC, the learner can explain Public Service Commissions and the protection of civil servants, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M058"
+   ],
+   "microtopic_ids": [
+    "POL-M058"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X059",
+   "tier": 2,
+   "name": "Compare the commissions for Scheduled Castes, Scheduled Tribes and Backward Classes",
+   "learning_outcome": "Given an unseen multiple-choice question on NCST, NCSC, NCBC & Special Officer for Linguistic Minorities, the learner can compare the commissions for Scheduled Castes, Scheduled Tribes and Backward Classes, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M059"
+   ],
+   "microtopic_ids": [
+    "POL-M059"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X060-A",
+   "tier": 2,
+   "name": "Explain the human rights commissions",
+   "learning_outcome": "Given an unseen multiple-choice question on NHRC, SHRC, CVC, CBI, Lokpal & CIC/RTI, the learner can explain the human rights commissions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M060"
+   ],
+   "microtopic_ids": [
+    "POL-M060"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X060-B",
+   "tier": 2,
+   "name": "Compare vigilance, investigation and Lokpal bodies",
+   "learning_outcome": "Given an unseen multiple-choice question on NHRC, SHRC, CVC, CBI, Lokpal & CIC/RTI, the learner can compare vigilance, investigation and Lokpal bodies, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M060"
+   ],
+   "microtopic_ids": [
+    "POL-M060"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X060-C",
+   "tier": 2,
+   "name": "Apply the Right to Information Act",
+   "learning_outcome": "Given an unseen multiple-choice question on NHRC, SHRC, CVC, CBI, Lokpal & CIC/RTI, the learner can apply the Right to Information Act, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M060"
+   ],
+   "microtopic_ids": [
+    "POL-M060"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X060",
+   "tier": 2,
+   "name": "Distinguish constitutional, statutory and executive bodies",
+   "learning_outcome": "Given an unseen multiple-choice question on NHRC, SHRC, CVC, CBI, Lokpal & CIC/RTI, the learner can distinguish constitutional, statutory and executive bodies, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M060"
+   ],
+   "microtopic_ids": [
+    "POL-M060"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X061-A",
+   "tier": 2,
+   "name": "Explain NITI Aayog and what changed from the Planning Commission",
+   "learning_outcome": "Given an unseen multiple-choice question on NITI Aayog, Law Commission & Other Regulatory Bodies, the learner can explain NITI Aayog and what changed from the Planning Commission, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M061"
+   ],
+   "microtopic_ids": [
+    "POL-M061"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X061",
+   "tier": 2,
+   "name": "Match regulators and national bodies with their basis and function",
+   "learning_outcome": "Given an unseen multiple-choice question on NITI Aayog, Law Commission & Other Regulatory Bodies, the learner can match regulators and national bodies with their basis and function, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M061"
+   ],
+   "microtopic_ids": [
+    "POL-M061"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X062-A",
+   "tier": 2,
+   "name": "Apply provisions of the criminal laws and evidence law",
+   "learning_outcome": "Given an unseen multiple-choice question on Criminal Laws, Preventive Detention & Internal Security Governance, the learner can apply provisions of the criminal laws and evidence law, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M062"
+   ],
+   "microtopic_ids": [
+    "POL-M062"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X062",
+   "tier": 2,
+   "name": "Explain preventive detention, special laws and internal security",
+   "learning_outcome": "Given an unseen multiple-choice question on Criminal Laws, Preventive Detention & Internal Security Governance, the learner can explain preventive detention, special laws and internal security, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M062"
+   ],
+   "microtopic_ids": [
+    "POL-M062"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X063-A",
+   "tier": 2,
+   "name": "Explain e-governance, citizen charters and service delivery",
+   "learning_outcome": "Given an unseen multiple-choice question on Public Policy, E-Governance & Welfare Schemes, the learner can explain e-governance, citizen charters and service delivery, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M063"
+   ],
+   "microtopic_ids": [
+    "POL-M063"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X063",
+   "tier": 2,
+   "name": "Match public policies and welfare schemes with aims and coverage",
+   "learning_outcome": "Given an unseen multiple-choice question on Public Policy, E-Governance & Welfare Schemes, the learner can match public policies and welfare schemes with aims and coverage, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M063"
+   ],
+   "microtopic_ids": [
+    "POL-M063"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X065",
+   "tier": 2,
+   "name": "Sequence Assam’s Chief Ministers, Speakers and Assembly events",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Executive, Legislature & Chief Ministers, the learner can sequence Assam’s Chief Ministers, Speakers and Assembly events, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M065"
+   ],
+   "microtopic_ids": [
+    "POL-M065"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X066",
+   "tier": 2,
+   "name": "Explain the Sixth Schedule councils and the Inner Line Permit in Assam",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Sixth Schedule, Autonomous Councils & ILP, the learner can explain the Sixth Schedule councils and the Inner Line Permit in Assam, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M066"
+   ],
+   "microtopic_ids": [
+    "POL-M066"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "POL-X067",
+   "tier": 2,
+   "name": "Apply Assam’s panchayat, municipal and State laws",
+   "learning_outcome": "Given an unseen multiple-choice question on Assam Local Governance, Portals & State Laws, the learner can apply Assam’s panchayat, municipal and State laws, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "POL-M067"
+   ],
+   "microtopic_ids": [
+    "POL-M067"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X011-A",
+   "tier": 2,
+   "name": "Explain fission, fusion and reactor control",
+   "learning_outcome": "Given an unseen multiple-choice question on Atomic Structure, Radioactivity, Fission, Fusion & Nuclear Reactors, the learner can explain fission, fusion and reactor control, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M011"
+   ],
+   "microtopic_ids": [
+    "SCI-M011"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X011-B",
+   "tier": 2,
+   "name": "Interpret radioactive decay, half-life and radiation",
+   "learning_outcome": "Given an unseen multiple-choice question on Atomic Structure, Radioactivity, Fission, Fusion & Nuclear Reactors, the learner can interpret radioactive decay, half-life and radiation, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M011"
+   ],
+   "microtopic_ids": [
+    "SCI-M011"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X011",
+   "tier": 2,
+   "name": "Relate atomic models, quantum ideas and particles",
+   "learning_outcome": "Given an unseen multiple-choice question on Atomic Structure, Radioactivity, Fission, Fusion & Nuclear Reactors, the learner can relate atomic models, quantum ideas and particles, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M011"
+   ],
+   "microtopic_ids": [
+    "SCI-M011"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X021-A",
+   "tier": 2,
+   "name": "Relate DNA, RNA, genes and chromosomes",
+   "learning_outcome": "Given an unseen multiple-choice question on Genetics, DNA/RNA, Mendelian Inheritance & Evolution, the learner can relate DNA, RNA, genes and chromosomes, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M021"
+   ],
+   "microtopic_ids": [
+    "SCI-M021"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X021",
+   "tier": 2,
+   "name": "Explain inheritance and evolution",
+   "learning_outcome": "Given an unseen multiple-choice question on Genetics, DNA/RNA, Mendelian Inheritance & Evolution, the learner can explain inheritance and evolution, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M021"
+   ],
+   "microtopic_ids": [
+    "SCI-M021"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X028-A",
+   "tier": 2,
+   "name": "Evaluate GM crops, their regulation and use",
+   "learning_outcome": "Given an unseen multiple-choice question on Recombinant DNA, CRISPR, GM Crops, Cloning & Stem Cells, the learner can evaluate GM crops, their regulation and use, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M028"
+   ],
+   "microtopic_ids": [
+    "SCI-M028"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X028",
+   "tier": 2,
+   "name": "Explain gene editing, cloning, stem cells and vaccines",
+   "learning_outcome": "Given an unseen multiple-choice question on Recombinant DNA, CRISPR, GM Crops, Cloning & Stem Cells, the learner can explain gene editing, cloning, stem cells and vaccines, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M028"
+   ],
+   "microtopic_ids": [
+    "SCI-M028"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X029",
+   "tier": 2,
+   "name": "Explain vaccines, bioinformatics and biotechnology missions",
+   "learning_outcome": "Given an unseen multiple-choice question on Vaccines, Bioremediation, Bioinformatics & Indian Biotech Missions, the learner can explain vaccines, bioinformatics and biotechnology missions, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M029"
+   ],
+   "microtopic_ids": [
+    "SCI-M029"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X031-A",
+   "tier": 2,
+   "name": "Distinguish computer hardware, software, memory and number systems",
+   "learning_outcome": "Given an unseen multiple-choice question on Computers, Hardware, Software, Networking, Cybersecurity & Semiconductors, the learner can distinguish computer hardware, software, memory and number systems, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M031"
+   ],
+   "microtopic_ids": [
+    "SCI-M031"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X031-B",
+   "tier": 2,
+   "name": "Explain networks, the internet and cyber security",
+   "learning_outcome": "Given an unseen multiple-choice question on Computers, Hardware, Software, Networking, Cybersecurity & Semiconductors, the learner can explain networks, the internet and cyber security, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M031"
+   ],
+   "microtopic_ids": [
+    "SCI-M031"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X031",
+   "tier": 2,
+   "name": "Identify digital public services and applied computing",
+   "learning_outcome": "Given an unseen multiple-choice question on Computers, Hardware, Software, Networking, Cybersecurity & Semiconductors, the learner can identify digital public services and applied computing, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M031"
+   ],
+   "microtopic_ids": [
+    "SCI-M031"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X032-A",
+   "tier": 2,
+   "name": "Evaluate artificial intelligence and robotics applications",
+   "learning_outcome": "Given an unseen multiple-choice question on AI, Quantum Computing, 5G/6G, Blockchain, Robotics & Defence Tech (DRDO), the learner can evaluate artificial intelligence and robotics applications, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M032"
+   ],
+   "microtopic_ids": [
+    "SCI-M032"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X032-B",
+   "tier": 2,
+   "name": "Explain blockchain and digital-token technology",
+   "learning_outcome": "Given an unseen multiple-choice question on AI, Quantum Computing, 5G/6G, Blockchain, Robotics & Defence Tech (DRDO), the learner can explain blockchain and digital-token technology, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M032"
+   ],
+   "microtopic_ids": [
+    "SCI-M032"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X032-C",
+   "tier": 2,
+   "name": "Compare mobile, optical and quantum communication",
+   "learning_outcome": "Given an unseen multiple-choice question on AI, Quantum Computing, 5G/6G, Blockchain, Robotics & Defence Tech (DRDO), the learner can compare mobile, optical and quantum communication, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M032"
+   ],
+   "microtopic_ids": [
+    "SCI-M032"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X032-D",
+   "tier": 2,
+   "name": "Classify indigenous defence technology",
+   "learning_outcome": "Given an unseen multiple-choice question on AI, Quantum Computing, 5G/6G, Blockchain, Robotics & Defence Tech (DRDO), the learner can classify indigenous defence technology, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M032"
+   ],
+   "microtopic_ids": [
+    "SCI-M032"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "SCI-X032",
+   "tier": 2,
+   "name": "Identify emerging technologies and their uses",
+   "learning_outcome": "Given an unseen multiple-choice question on AI, Quantum Computing, 5G/6G, Blockchain, Robotics & Defence Tech (DRDO), the learner can identify emerging technologies and their uses, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "SCI-M032"
+   ],
+   "microtopic_ids": [
+    "SCI-M032"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "APT-X013-A",
+   "tier": 2,
+   "name": "Apply models of emotional intelligence: Goleman, Bar-On, Mayer–Salovey",
+   "learning_outcome": "Given an unseen multiple-choice question on Emotional intelligence, behaviour and personality, the learner can apply models of emotional intelligence: Goleman, Bar-On, Mayer–Salovey, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "APT-M013"
+   ],
+   "microtopic_ids": [
+    "APT-M013"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "APT-X013-B",
+   "tier": 2,
+   "name": "Recognise personality theories and common disorders",
+   "learning_outcome": "Given an unseen multiple-choice question on Emotional intelligence, behaviour and personality, the learner can recognise personality theories and common disorders, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "APT-M013"
+   ],
+   "microtopic_ids": [
+    "APT-M013"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  },
+  {
+   "competency_id": "APT-X013",
+   "tier": 2,
+   "name": "Explain emotion, motivation and behaviour",
+   "learning_outcome": "Given an unseen multiple-choice question on Emotional intelligence, behaviour and personality, the learner can explain emotion, motivation and behaviour, and can reject a plausible wrong option.",
+   "topic_ids": [
+    "APT-M013"
+   ],
+   "microtopic_ids": [
+    "APT-M013"
+   ],
+   "prerequisite_competency_ids": [],
+   "evidence": "At least two different questions answered correctly, with the reason for rejecting one wrong option.",
+   "question_formats": [
+    "MCQ",
+    "Statement-based MCQ",
+    "Match the following"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

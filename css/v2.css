@@ -1,0 +1,70 @@
+/* Parishram V2. Every rule sits under a .pv2- class, so removing a switch removes its styling. */
+.pv2-nav .sk-quick,.pv2-nav .sk-brand-tag,.pv2-nav .sk-brand-divider,.pv2-nav .sk-brand-sub,.pv2-nav header .sk-util-btn.sk-desktop-only{display:none!important}
+.pv2-nav .sk-brand-btn{min-height:44px}
+.pv2-head{display:none!important;gap:6px;align-items:center}
+.pv2-nav .sk-brand-title{font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:500}
+@media (min-width:1024px){.pv2-head{display:inline-flex!important}.pv2-nav .sk-primary-nav .sk-nav-btn{white-space:nowrap}}
+@media (min-width:1024px) and (max-width:1279px){.pv2-head .pv2-head-label,.pv2-nav #btnToggleNotepad span{display:none}.pv2-nav .sk-primary-nav{gap:0}.pv2-nav .sk-primary-nav .sk-nav-btn{padding-left:7px;padding-right:7px}}
+@media (max-width:1023px){.pv2-nav #secondaryNavBar.has-children[data-group=profile]{display:block;overflow-x:auto}.pv2-nav #secondaryNavBar[data-group=profile] .sk-tier2-inner{display:flex;gap:4px;white-space:nowrap;padding:6px 12px}.pv2-nav #secondaryNavBar[data-group=profile] .sk-subnav-btn{min-height:44px}}
+
+#pv2Home{max-width:1210px;margin:0 auto;color:#133b33}
+#pv2Home h1,#pv2Home .pv2-hero h2{font-family:Georgia,'Times New Roman',serif;font-weight:500;margin:4px 0}
+#pv2Home h1{font-size:clamp(28px,4vw,42px);line-height:1.15}
+.pv2-title,.pv2-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.pv2-title{margin-bottom:22px}.pv2-row{margin:26px 0 12px}
+.pv2-row h2{font-size:22px;font-weight:700}
+.pv2-kicker{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#3d6e62;margin:0}
+.pv2-hero{background:linear-gradient(100deg,#e1ede6,#cfe0d6);border:1px solid #d5e3dc;border-radius:16px;padding:28px 34px;min-height:180px}
+.pv2-hero h2{font-size:30px}.pv2-hero p{margin:6px 0;color:#4c655f}.pv2-hero .pv2-kicker{color:#3d6e62}
+.pv2-btn{background:#135a47;color:#fff;border:1px solid #135a47;border-radius:8px;padding:11px 18px;font-weight:700;min-height:44px;cursor:pointer;margin-top:8px}
+.pv2-btn.pv2-quiet{background:#fff;color:#135a47;border-color:#d3ded9}
+.pv2-link{background:none;border:0;padding:0;color:#116653;font-weight:700;cursor:pointer;min-height:44px;text-align:left}
+.pv2-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.pv2-card{background:#fff;border:1px solid #e1e7e4;border-radius:16px;padding:22px 24px 12px;display:flex;flex-direction:column;gap:6px}
+.pv2-card h3{font-size:21px;font-weight:700;margin:8px 0 0}.pv2-card p{color:#566a65;margin:0;overflow-wrap:anywhere}.pv2-card .pv2-link{margin-top:auto}
+.pv2-num{font-family:Georgia,serif;font-size:21px;background:#e8f3ee;color:#135a47;border-radius:6px;padding:4px 11px;align-self:flex-start}
+.pv2-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
+.pv2-tile{background:#fff;border:1px solid #e1e7e4;border-radius:14px;padding:18px 20px;text-align:left;cursor:pointer;color:#135a47}
+.pv2-tile span{display:block;color:#566a65;font-size:13.5px;margin-top:4px}
+.pv2-fold{max-width:1210px;margin:28px auto 0;border-top:1px solid #dfe6e3;padding-top:6px}
+.pv2-fold>summary{cursor:pointer;font-weight:700;color:#135a47;padding:12px 0}
+.pv2-wait{color:#566a65}
+:is(.pv2-btn,.pv2-link,.pv2-tile,.pv2-fold>summary,.pv2-head,.pv2-cal button):focus-visible{outline:3px solid #1c8068;outline-offset:2px}
+
+.pv2-panel{background:#fff;border:1px solid #e1e7e4;border-radius:14px;padding:20px;margin:16px 0}
+.pv2-panel h2{margin-top:0}
+.pv2-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}.pv2-two>.pv2-panel{margin:0}
+.pv2-meter{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.pv2-ring{width:120px;height:120px;border-radius:50%;background:conic-gradient(#187360 calc(var(--p)*1%),#e6eeea 0);display:grid;place-items:center;flex-shrink:0}
+.pv2-ring span{width:96px;height:96px;border-radius:50%;background:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-size:34px}
+.pv2-big{font-size:20px;font-weight:700;margin:0}
+.pv2-field{display:block;margin:10px 0;font-weight:600}
+.pv2-field :is(input,select){font:inherit;border:1px solid #cdd9d5;border-radius:6px;padding:7px 9px;min-height:40px;max-width:100%}
+.pv2-bar{height:9px;border-radius:5px;background:#e6eeea;overflow:hidden;margin:8px 0}.pv2-bar i{display:block;height:100%;background:#2a806c}
+.pv2-list{list-style:none;padding:0;margin:8px 0}
+.pv2-list li{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;border-top:1px solid #e6ebe9;padding:11px 0}
+.pv2-list small{display:block;color:#566a65}
+.pv2-tag{background:#e8f3ee;border-radius:6px;padding:4px 10px;font-size:13px;font-weight:700;color:#135a47}
+.pv2-edit>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+
+.pv2-cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:8px}
+.pv2-cal b{font-size:12px;color:#566a65;text-align:center}
+.pv2-cal button{min-height:52px;border:1px solid #e1e7e4;background:#fff;border-radius:6px;cursor:pointer;padding:3px}
+.pv2-cal button.on{background:#e1efe8}.pv2-cal button.sel{border:2px solid #135a47}
+.pv2-cal small{display:block;font-size:10.5px;color:#135a47}
+.pv2-day input{width:80px;font:inherit;border:1px solid #cdd9d5;border-radius:6px;padding:6px}
+
+.pv2-timer{position:fixed;inset:0;z-index:60;background:#0d3029;color:#f3f7f5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}
+.pv2-clock{font:300 clamp(56px,16vw,150px)/1 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.pv2-focus-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;opacity:0;transition:opacity .2s}
+.pv2-timer.show .pv2-focus-actions,.pv2-focus-actions:focus-within{opacity:1}
+.pv2-timer button{min-height:44px;padding:10px 18px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-weight:600;cursor:pointer}
+.pv2-timer button.main{background:#f0e2bb;color:#14362f;border-color:#f0e2bb}
+.pv2-timer button:focus-visible{outline:3px solid #f0e2bb;outline-offset:3px}
+html.pv2-focusing{overflow:hidden}
+html.pv2-focusing .pa-panel{z-index:70!important;top:0!important}
+html.pv2-focusing .pa-backdrop{z-index:65!important;top:0!important}
+@media (min-width:1440px){html.pv2-focusing .pv2-timer{right:0}html.pv2-focusing.pa-open .pv2-timer{right:var(--pa-w)}}
+@media (prefers-reduced-motion:reduce){.pv2-focus-actions{transition:none}}
+.pv2-fc-ask{position:absolute;left:12px;top:10px;z-index:3;min-height:36px;border:1px solid #cdd9d5;background:#fff;color:#135a47;border-radius:18px;padding:4px 14px;font-weight:700;cursor:pointer}
+@media print{.pv2-timer{display:none}}
